@@ -1,4 +1,5 @@
-- Training Slides
+**Training Slides**
 
-Training Videos
+
+**Training Videos**
 1. TOPIC <LINK> 
