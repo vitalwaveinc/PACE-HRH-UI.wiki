@@ -1,12 +1,12 @@
-**1. Introduction	**
+**1. Introduction**
 * Role of Modeling in HRH Planning	
 * Objectives of PACE-HRH	
 * Scope and Audience	
 * What Can (and Can’t) the PACE-HRH Model Do?	
 
 **2. Model Description	**
-* Conceptual Framing	
-* Statistical Foundations	
+- Conceptual Framing	
+- Statistical Foundations	
 - Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated	
 - PACE-HRH Model Parameters	
 
