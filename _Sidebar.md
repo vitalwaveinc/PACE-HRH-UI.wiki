@@ -14,3 +14,5 @@ Home
 11. References
 12. Frequently Asked Questions and Common Misperceptions
 13. Appendices
+
+[Training Materials](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Training-Materials)
