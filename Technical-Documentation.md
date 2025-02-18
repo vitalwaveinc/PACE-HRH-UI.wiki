@@ -4,49 +4,49 @@
 * Scope and Audience	
 * What Can (and Can’t) the PACE-HRH Model Do?	
 
-**2. Model Description	**
+**2. Model Description**
 - Conceptual Framing	
 - Statistical Foundations	
 - Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated	
 - PACE-HRH Model Parameters	
 
-**3. Input Data Description	**
-Input Data	
-Data Sources	
-Data Quality Considerations for the Ethiopia Baseline Model	
+**3. Input Data Description**
+- Input Data	
+- Data Sources	
+- Data Quality Considerations for the Ethiopia Baseline Model	
 
-4. Model Implementation: Preparing Model Input Sheets	
-Preparing the Model Input Sheets for the User Interface	
+**4. Model Implementation: Preparing Model Input Sheets**	
+- Preparing the Model Input Sheets for the User Interface	
 
-5. Model Implementation: Running the Model	
-Getting Started with Shiny User Interface	
-Troubleshooting: Understanding validation reports and common errors	
+**5. Model Implementation: Running the Model**	
+- Getting Started with Shiny User Interface	
+- Troubleshooting: Understanding validation reports and common errors	
 
-6. Model Implementation: Making Targeted Changes to Model Parameters	
-Making Changes Directly through the UI	
-Making Changes by Uploading Single Sheets through the UI	
-Making Changes Directly to the Model Input Sheet	
+**6. Model Implementation: Making Targeted Changes to Model Parameters**	
+- Making Changes Directly through the UI	
+- Making Changes by Uploading Single Sheets through the UI	
+- Making Changes Directly to the Model Input Sheet	
 
-7. Putting the Model to Use: Applications and Interpretation	
-Suggested Use: Supporting Annual Planning	
-Illustrative Use Cases for Model Use	
-Output Interpretation	
+**7. Putting the Model to Use: Applications and Interpretation**	
+- Suggested Use: Supporting Annual Planning	
+- Illustrative Use Cases for Model Use	
+- Output Interpretation	
 
-8. Considerations for Use of PACE-HRH Model
+**8. Considerations for Use of PACE-HRH Model**
 
-9. Future Improvements	
-PACE-HRH Model	
-Data	
-User Interface	
+**9. Future Improvements**	
+- PACE-HRH Model	
+- Data	
+- User Interface	
 
-10. Contribution and Support	
+**10. Contribution and Support**	
 
-11. References	
+**11. References**	
 
-12. Frequently Asked Questions and Common Misperceptions	
+**12. Frequently Asked Questions and Common Misperceptions**	
 
-Appendices	
-Appendix 1: List of Model Parameters	
-Appendix 2: Data Dictionary	
-Appendix 3:  List of Tasks included in Model Input Sheet	
-[Appendix 4: Getting Started with R Studio](https://docs.google.com/document/d/1jYgT-hs-Z3K3Zx7cpOoe83SBNO8TXmOQ/edit#heading=h.cndbeem8rlu)
+**Appendices**	
+- Appendix 1: List of Model Parameters	
+- Appendix 2: Data Dictionary	
+- Appendix 3:  List of Tasks included in Model Input Sheet	
+- [Appendix 4: Getting Started with R Studio](https://docs.google.com/document/d/1jYgT-hs-Z3K3Zx7cpOoe83SBNO8TXmOQ/edit#heading=h.cndbeem8rlu)
