@@ -22,3 +22,6 @@ This technical documentation is a comprehensive reference to support users in Et
 
 The documentation and examples here reflect a modified version of the publicly available PACE-HRH model that has been tailored for the Ethiopian context. All content will be available on an updated website that hosts all the model content, documentation, software code, and record of changes. In this case, we are using the GitHub platform with Wiki page for the PACE-HRH model. 
 
+## What Can (and Can’t) the PACE-HRH Model Do? 
+Like all models, the PACE-HRH model has a specific purpose, which means it is a good tool for some purposes but not others. The table below summarizes what this specific model is designed to do, as well as what it does not do. Where there are other tools that are better placed than PACE-HRH, they have been noted below.
+
