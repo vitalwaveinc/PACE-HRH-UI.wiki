@@ -26,12 +26,11 @@ The documentation and examples here reflect a modified version of the publicly a
 Like all models, the PACE-HRH model has a specific purpose, which means it is a good tool for some purposes but not others. The table below summarizes what this specific model is designed to do, as well as what it does not do. Where there are other tools that are better placed than PACE-HRH, they have been noted below.
 
 **Table 1 - Summary capabilities of PACE-HRH model**
-| The PACE-HRH Model DOES  | The PACE-HRH Model DOES NOT… |
+| The PACE-HRH Model DOES  | The PACE-HRH Model DOES NOT |
 | ------------- | ------------- |
 | … create an estimate of the future workload (in hours per week of health worker time) associated with delivering a specific package of health services  | … inform workforce performance management  |
 | … create estimates of future workload at the level of a specific catchment   | …create direct cost estimates related to workforce (though such estimates may be calculated using forecasts and other data)  |
-| …create future estimates that are specific to a given region and health post type (e.g., basic, comprehensive, merged)  | …produce real-time measures of workload (at any level)
-** the [WISN](https://www.who.int/tools/wisn) tool is designed to help estimate present-day gaps in workforce based on expert standards of ideal workload  |
+| …create future estimates that are specific to a given region and health post type (e.g., basic, comprehensive, merged)  | …produce real-time measures of workload (at any level) the [WISN](https://www.who.int/tools/wisn) tool is designed to help estimate present-day gaps in workforce based on expert standards of ideal workload  |
 | …use a statistical simulation to estimate workload growth based on fixed starting values  | ….directly model disease caseload 
 
 (anticipated changes in disease incidence and prevalence are manually set in model inputs )
