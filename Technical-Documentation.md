@@ -3,7 +3,7 @@
 * [Objectives of PACE-HRH](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#objectives-of-pace-hrh)	
 * [Considerations for Use of PACE-HRH](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#considerations-for-use-of-pace-hrh)
 * [Scope and Audience](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#scope-and-audience)	
-* What Can (and Can’t) the PACE-HRH Model Do?	
+* [What Can (and Can’t) the PACE-HRH Model Do?](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#what-can-and-cant-the-pace-hrh-model-do)	
 
 **2. Model Description**
 - Conceptual Framing	
