@@ -1,4 +1,4 @@
-**1. [Introduction**](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction)
+**1. [Introduction](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction)**
 * Role of Modeling in HRH Planning	
 * Objectives of PACE-HRH	
 * Scope and Audience	
