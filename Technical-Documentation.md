@@ -1,7 +1,7 @@
 **1. [Introduction](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction)**
 * [Role of Modeling in HRH Planning](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#role-of-modeling-in-hrh-planning)	
 * [Objectives of PACE-HRH](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#objectives-of-pace-hrh)	
-* [Scope and Audience]((https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#scope-and-audience)	
+* [Scope and Audience](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#scope-and-audience)	
 * What Can (and Can’t) the PACE-HRH Model Do?	
 
 **2. Model Description**
