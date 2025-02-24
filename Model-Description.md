@@ -14,3 +14,10 @@ Because it is not possible to know precisely how these dynamics will change over
 
 Key parameters that are sampled this way are called stochastic parameters. They include fertility, mortality, starting rates for each task, and the annual change rate associated with fertility, mortality, and each task. Time per task, hours per week, and the optional seasonality data are also stochastic parameters. By running the model many times and averaging the results, the model can produce an estimate of the time required for all tasks in the package with a confidence interval that reflects the uncertainty in how these change over time. This produces more realistic estimates of time requirements to deliver planned services and allows users to explore the implications of changes in one or more of the model parameters.
 
+## Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated
+
+| First Header  | Second Header | Third Header |
+| ------------- | ------------- | ------------ |
+| Content Cell  | Content Cell  | Content Cell |
+| Content Cell  | Content Cell  | Content Cell |
+
