@@ -8,3 +8,11 @@ PACE-HRH is a simulation model that enables human resources for health (HRH) man
 
 The open-source PACE-HRH model has been utilized in Ethiopia in collaboration with the Ministry of Health, MERQ Consultancy, Vital Wave, and the Institute for Disease Modeling (IDM) (part of the Gates Foundation). Together, the consortium of partners have enhanced the model inputs based on time and motion data collected from across 29 health posts and 127 health workers in Ethiopia in 2023 and 2024. This study supplied ground truth data for the time per task estimates that fuel the PACE-HRH model. The team also updated the task lists, staffing models, and other supporting data to align with the Health Extension Program (HEP) Optimization Roadmap as closely as possible. This ensures the model represents the HEP context using the best available data and expert knowledge. 
 
+**Considerations for Use of PACE-HRH**/
+The outputs from the PACE-HRH model simulations are statistical estimates. The outputs are affected by the accuracy of input data including population estimates, the starting incidence or prevalence rate of the task (which generally follows from the estimated prevalence or incidence of a disease or condition in the population), as well as the anticipated change rates and seasonality data. 
+
+The true power of the model is not in the precise articulation of exact numbers of HWs in specific years, but rather in exploring how HRH workload will grow as the population evolves, and how different service models and catchment sizes may be affected. The model can help identify the tasks that are driving time requirements, and prompt strategic planning around training, staffing, and potential innovations that can better enable the planned workforce to meet health needs.  
+
+The model is a tool to visualize the ways in which the needs of regions differ and support proactive planning to better aide the workforce as the population and health system evolve (e.g., through task allocation by cadres, utilization rates, or the mix of health post types in a region). It is not a precise calculator of the number of HWs that will be needed, but rather an estimate that can strengthen workforce planning by making it easier to anticipate future needs.
+
+
