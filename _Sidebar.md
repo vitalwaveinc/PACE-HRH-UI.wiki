@@ -1,6 +1,6 @@
 [Home](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki)
 
-[Technical Documentation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Technical-Documentation)
+[Technical Documentation Table of Contents](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Technical-Documentation-Table-of-Contents)
 1. [Introduction](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction) 
 2. Model Description
 3. Input Data Description
