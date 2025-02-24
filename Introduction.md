@@ -15,4 +15,10 @@ The true power of the model is not in the precise articulation of exact numbers 
 
 The model is a tool to visualize the ways in which the needs of regions differ and support proactive planning to better aide the workforce as the population and health system evolve (e.g., through task allocation by cadres, utilization rates, or the mix of health post types in a region). It is not a precise calculator of the number of HWs that will be needed, but rather an estimate that can strengthen workforce planning by making it easier to anticipate future needs.
 
+**Scope and Audience**\
+This technical documentation and guide supports the adoption, use, and troubleshooting of the PACE-HRH model. It brings together publicly available documentation for the generic PACE-HRH model with detailed guidance based on first-hand experience adapting and using the model in the context of the Ethiopian Health Extension Program. 
+
+This technical documentation is a comprehensive reference to support users in Ethiopia to understand how the PACE-HRH model works, configure and run the model independently using its User Interface, and make targeted changes to model inputs as needed to support analysis of different workforce scenarios.
+
+The documentation and examples here reflect a modified version of the publicly available PACE-HRH model that has been tailored for the Ethiopian context. All content will be available on an updated website that hosts all the model content, documentation, software code, and record of changes. In this case, we are using the GitHub platform with Wiki page for the PACE-HRH model. 
 
