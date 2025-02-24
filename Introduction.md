@@ -25,7 +25,7 @@ The documentation and examples here reflect a modified version of the publicly a
 ## What Can (and Can’t) the PACE-HRH Model Do? 
 Like all models, the PACE-HRH model has a specific purpose, which means it is a good tool for some purposes but not others. The table below summarizes what this specific model is designed to do, as well as what it does not do. Where there are other tools that are better placed than PACE-HRH, they have been noted below.
 
-**Table 1 - Summary capabilities of PACE-HRH model**
+**Table 1 - Summary Capabilities of the PACE-HRH model**
 | The PACE-HRH Model DOES  | The PACE-HRH Model DOES NOT |
 | ------------- | ------------- |
 | … create an estimate of the future workload (in hours per week of health worker time) associated with delivering a specific package of health services  | … inform workforce performance management  |
