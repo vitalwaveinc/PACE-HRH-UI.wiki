@@ -5,8 +5,8 @@
 * [Scope and Audience](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#scope-and-audience)	
 * [What Can (and Can’t) the PACE-HRH Model Do?](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction#what-can-and-cant-the-pace-hrh-model-do)	
 
-**2. Model Description**
-- Conceptual Framing	
+**2. [Model Description](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description)**
+- [Conceptual Framing](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#conceptual-framing)	
 - Statistical Foundations	
 - Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated	
 - PACE-HRH Model Parameters	
