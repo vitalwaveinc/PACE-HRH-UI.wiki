@@ -50,4 +50,4 @@
 - Appendix 1: List of Model Parameters	
 - Appendix 2: Data Dictionary	
 - Appendix 3:  List of Tasks included in Model Input Sheet	
-- [Appendix 4: Getting Started with R Studio](https://docs.google.com/document/d/1jYgT-hs-Z3K3Zx7cpOoe83SBNO8TXmOQ/edit#heading=h.cndbeem8rlu)
+- Appendix 4: Getting Started with R Studio
