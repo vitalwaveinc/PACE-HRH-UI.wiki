@@ -9,7 +9,7 @@
 - [Conceptual Framing](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#conceptual-framing)	
 - [Statistical Foundations](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#statistical-foundations)	
 - [Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#understanding-tasks-in-the-pace-hrh-model-and-how-workload-is-estimated)	
-- PACE-HRH Model Parameters	
+- [PACE-HRH Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#pace-hrh-model-parameters)	
 
 **3. Input Data Description**
 - Input Data	
