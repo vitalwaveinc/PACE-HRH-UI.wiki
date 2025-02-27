@@ -3,7 +3,7 @@
 [Technical Documentation Table of Contents](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Technical-Documentation-Table-of-Contents)
 1. [Introduction](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Introduction) 
 2. [Model Description](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description)
-3. Input Data Description
+3. [Input Data Description](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description)
 4. Model Implementation: Preparing Model Input Sheets
 5. Model Implementation: Running the Model
 6. Model Implementation: Making Targeted Changes to Model Parameters
