@@ -53,6 +53,6 @@ Key parameters in each group are summarized below, and fully detailed in the mod
 
 The model includes numerous **parameters that relate to the management of the health workforce** that can be adjusted by the user, including the following.
 
-- Tasks performed by HWs: 
-  - Estimated time per task: this is based on the estimates from the time and motion study as a baseline. The corresponding parameters are MinsPerContact and HoursPerWeek in the model input sheet.
-  - Starting rate for tasks in the service package: the model will incorporate the starting rate for each task, which is either a prevalence or incidence percentage of the relevant population, or “all,” meaning all members of the relevant population. For tasks related to treating a disease condition, the starting rate will often mirror the prevalence or incidence in the population. For other tasks, such as vaccination, the starting rate may simply be 100% (or “all”), to indicate that all individuals in the relevant population should receive the task. This is represented as Starting Rate in the model input sheet.
+- **Tasks performed by HWs**: 
+  - **Estimated time per task**: this is based on the estimates from the time and motion study as a baseline. The corresponding parameters are **MinsPerContact** and **HoursPerWeek** in the model input sheet.
+  - **Starting rate for tasks in the service package**: the model will incorporate the starting rate for each task, which is either a prevalence or incidence percentage of the relevant population, or “all,” meaning all members of the relevant population. For tasks related to treating a disease condition, the starting rate will often mirror the prevalence or incidence in the population. For other tasks, such as vaccination, the starting rate may simply be 100% (or “all”), to indicate that all individuals in the relevant population should receive the task. This is represented as **Starting Rate** in the model input sheet.
