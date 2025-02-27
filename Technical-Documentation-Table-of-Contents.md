@@ -19,9 +19,9 @@
 **4. [Model Implementation: Preparing Model Input Sheets](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets)**	
 - [Preparing the Model Input Sheets for the User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets#preparing-the-model-input-sheets-for-the-user-interface)	
 
-**5. Model Implementation: Running the Model**	
-- Getting Started with Shiny User Interface	
-- Troubleshooting: Understanding validation reports and common errors	
+**5. [Model Implementation: Running the Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model)**	
+- [Getting Started with Shiny User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model#getting-started-with-shiny-user-interface)	
+- [Troubleshooting: Understanding Validation Reports and Common Errors](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model#troubleshooting-understanding-validation-reports-and-common-errors)	
 
 **6. Model Implementation: Making Targeted Changes to Model Parameters**	
 - Making Changes Directly through the UI	
