@@ -16,8 +16,8 @@
 - [Data Sources](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description#data-sources)	
 - [Data Quality Considerations for the Ethiopia Baseline Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description#data-quality-considerations-for-the-ethiopia-pace-hrh-model---february-2025)	
 
-**4. Model Implementation: Preparing Model Input Sheets**	
-- Preparing the Model Input Sheets for the User Interface	
+**4. [Model Implementation: Preparing Model Input Sheets](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets)**	
+- [Preparing the Model Input Sheets for the User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets#preparing-the-model-input-sheets-for-the-user-interface)	
 
 **5. Model Implementation: Running the Model**	
 - Getting Started with Shiny User Interface	
