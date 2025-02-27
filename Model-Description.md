@@ -61,6 +61,6 @@ The model includes numerous **parameters that relate to the management of the he
 
 - **Catchment size**: this represents the population served by a health post in a specific region. It is labeled **BaselinePop** in the model input sheet.
 
-- **Coverage of planned services delivered*: The model generates projections with the assumption that 100% of planned services are delivered by default. This can be adjusted per task. For example, a task can be given a coverage target of 95% over the simulation period, if desired. These values can be set in the **CoverageRate** tab of the model input sheet.
+- **Coverage of planned services delivered**: The model generates projections with the assumption that 100% of planned services are delivered by default. This can be adjusted per task. For example, a task can be given a coverage target of 95% over the simulation period, if desired. These values can be set in the **CoverageRate** tab of the model input sheet.
 
 - **Standard working time and utilization for health workers**: Users can set both the number of weeks per year and hours per week that a health worker works in the simulation. In addition, users can set a **MaxUtilization** percentage to reflect the amount of time (of the standard working time per week) a health worker is “busy.” While the maximum value is 1, representing 100% busy, this is commonly set slightly under 1, for example, 0.85, to account for the reality that most workers are not busy every moment of their day. These are documented in the “Scenarios” tab of the model input sheet.
