@@ -15,9 +15,27 @@ Because it is not possible to know precisely how these dynamics will change over
 Key parameters that are sampled this way are called stochastic parameters. They include fertility, mortality, starting rates for each task, and the annual change rate associated with fertility, mortality, and each task. Time per task, hours per week, and the optional seasonality data are also stochastic parameters. By running the model many times and averaging the results, the model can produce an estimate of the time required for all tasks in the package with a confidence interval that reflects the uncertainty in how these change over time. This produces more realistic estimates of time requirements to deliver planned services and allows users to explore the implications of changes in one or more of the model parameters.
 
 ## Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated
+The core of the model is the task list. A “task” is defined as an activity that occurs in the delivery of health service - in this case, the model includes tasks that were observed as part of a time and motion study in Ethiopia. All tasks have a set of input parameters that must be specified prior to running the model (see Table 2 below). 
 
-| First Header  | Second Header | Third Header |
+**Table 2 - Relevant data points needed for each task included in the PACE-HRH Model**
+| Data point required for each task  | Example 1 | Example 2 |
 | ------------- | ------------- | ------------ |
-| Content Cell  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
+| Task name  | Measles vaccination | Treating uncomplicated malaria in children |
+| Relevant population | All children aged 1 year | All children aged 1-18 |
+| Incidence rate (or starting rate) for each task | 100% | 9.9% |
+| Number of contacts with health system | 2 (for full measles vaccination) | 1 |
+| Time per contact | 5 minutes | 12 minutes |
+| Annual change rate | 1 (rationale: program consistently wants 100% vaccination for children aged 1 year, so there is no change year over year ) | 0.88 (rationale: as malaria preventions efforts are strengthened, cases of malaria are expected to decrease over time) |
+| Cadre allocation | 100% by Health Extension Worker (HEW) | 50% by HEW and 50% by Nurse |
 
+Each task (e.g., treating uncomplicated malaria in children) has a relevant population, for example all children aged 1-18). Each task also has an incidence rate in the population, for example 9.9% of children aged 1-18 for uncomplicated malaria. The population and the incidence rate are used to calculate how many people in a given year receive the service (e.g., 100% for tasks that every person in the relevant population should receive, less than 100% for tasks related to conditions only some portion of the relevant population is expected to need).
+
+Once the number of people eligible for the service is calculated, the model calculates how much time it takes to complete the task. The number of people receiving the service are multiplied by the number of contacts within the health system to fully deliver the service. For example, there is only one interaction for treatment for each malaria case, which means there is one contact with the health system. The time for contact is also included for each task, for example fifteen minutes for each treatment interaction. The time per contact is multiplied by the number of contacts for each task to estimate the total workload in a given year per person receiving the service.
+
+For uncomplicated malaria, the expectation is that cases will go down over time as malaria prevention practices are strengthened. This would be represented in an annual change rate of less than one, indicating the prevalence would decrease over time. For another task, such as vaccination, that will continue to be delivered to every eligible person, a change rate of one would be included and 100% of the relevant population would be included in the calculation of workload.
+
+Each task can also be assigned to a specific cadre, in order to calculate the total cadre workload at the end. Coverage rates for each task per can also be included. 
+
+Some tasks are not specific to a population ratio (e.g., training, community engagement, travel, overhead). These are included in the model on a hours per week basis. 
+
+The model also includes additional data on population size, fertility, and mortality that accounts for how the total number of people eligible for each service will change over time, as the population changes. These data are needed for estimating the workload in future years, as population changes and the change rates associated with specific tasks are applied. They are discussed in more detail in the PACE HRH Model Parameters section, below.
