@@ -79,3 +79,45 @@ The CoverageRates sheets specify the service coverage rates for healthcare tasks
 - **Indicator**: Unique identifier for healthcare tasks, used to match the Indicator column in the TaskValues sheets.
 - **CommonName**: The human-readable common name for the task.
 - **Year columns C through W**: Service coverage rate for the healthcare task in each year over the course of the simulation. The column name indicates the year that the coverage rates are applied to. For example, column **Year 0** contains values for task-specific coverage rates at the beginning of the simulation, and column **Year 1** contains coverage rate values applied to the first year of the simulation. The values must be between zero and one: from no coverage to 100% coverage for the task-year combination. For example, the coverage rate for ANC visits can start at 50% in the beginning year of the simulation, and end at 95% in the ending year of the 20-year simulation. If the values are not filled in, the model will assume 100% coverage for that year-task combination.
+
+### TAB: SeasonalityCurves
+The **SeasonalityCurves** sheet describes birth seasonality and the seasonality of conditions like malnutrition, TB, malaria, and diarrhea. Each month of the year is listed in a row and each cell in a given column represents the proportion of those births or conditions that occur in a given month. 
+
+The values in each column should sum to 1. If they don’t sum to 1, the model will normalize the values; however, this may be a source of unexpected behavior. If you see strange seasonal patterns, we recommend verifying the sum of these values.
+
+You can add seasonality curves for additional conditions if desired by adding additional named columns. If you do so, you can then reference them on the **SeasonalityOffsets** tab.
+
+The SeasonalityCurves tab is referenced in the Scenarios manager. If you want to run scenarios with different seasonality curves, you can duplicate the SeasonalityCurves tab, modify it, and reference the different tabs in the Scenarios column M.
+
+### TAB: SeasonalityOffsets
+The **SeasonalityOffsets** sheet contains a list of the tasks that are affected by seasonality and how they are offset from (occurring before or after) the seasonality curves. Offsets are specified in months: negative values indicate the number of months prior to the event described by the seasonal curve, positive values are after, and values of zero indicate there is no time offset from the curve. The name of the curve listed in this sheet must match the name of the curve in the **SeasonalityCurves** sheet.
+
+For example, antenatal care visits are related to birth seasonality but precede those births by some period of time. The first round of treatment for malnutrition will not have an offset from the malnutrition seasonality curve, but follow-up visits occur at the 1, 2, and 3 month offsets. The number of contacts with the healthcare system listed in the offset table should match the number of contacts listed in the TaskValue sheets for that particular task. In other words, if four antenatal care visits are recommended, four offsets should be listed in this sheet.
+
+Up to six offset contacts can be specified in the model; additional contacts would require updates to the model code. Note that the first year of a simulation may show unreliable results due to positive seasonality offsets not being carried forward from the prior, unsimulated, year. For example, if you are simulating years 2030 through 2040, follow-up healthcare visits that take place in 2030 for malnutrition diagnosed in 2029 will not be included. We recommend ignoring the first simulated year if you expect this will be a major concern. This edge effect is handled on the final year of the simulation by running the model forward an additional year and adjusting for negative offset tasks.
+
+### TAB: CadreRoles
+Each scenario listed in the Scenarios sheet should have a staffing model detailed on the **CadreRoles** sheet. Columns ScenarioID, RoleID, StartYear, and EndYear jointly specify the staffing model for a scenario, and the same staffing model is used by TaskAllocByCadre sheets. Each row represents an individual healthcare worker with a unique RoleID, and healthcare tasks are allocated to this RoleID from StartYear to EndYear. Each scenario can have multiple healthcare workers. For example, a staffing model for three scenarios (“ComprehensiveMode”, “BasicModel”, “MergedModel”) in the Scenarios sheet would be represented in the CadreRoles sheet. In the “MergedModel” scenario, allocation of healthcare tasks to two health extension workers (“HEW1” & “HEW2”) could start in 2020. The allocation could end for “HEW1” in 2029 and for “HEW2” in 2034. RoleID and StartYear also appear on TaskAllocByCadre sheets, and the combination on both sheets must match.
+
+The user should record hours healthcare workers spend on participating in meetings, receiving supervision, and giving and receiving training in the column OverheadHoursPerWeek, since they should be accounted for separately from healthcare tasks listed in TaskValues sheets. In this model, tasks that are included in OverheadHoursPerWeek include: 
+- Meeting
+- Training
+- Meeting or training community structures and volunteers
+
+**Parameters**
+- **ScenarioID**: The name of the scenario to model, should match the UniqueID column in the Scenarios sheet. If a scenario is not listed, allocation of healthcare tasks to healthcare workers can’t be made.
+- **RoleID**: The unique identifier for each healthcare worker responsible for the healthcare tasks in each scenario, selected via a drop-down menu. This identifier must be unique in the same scenario, but can repeat across scenarios. For example, in the “MergedModel” scenario, healthcare tasks could be allocated among four healthcare workers through the course of the simulation, each healthcare worker with their own RoleID: two of them are health extension workers (“HEW1” & “HEW2”), and the other two are family health professionals (“FHP1” & “FHP2”).
+- **RoleDescription**: A text description for the type of healthcare worker (community health worker, nurse, doctor, etc.). Each scenario could have multiple healthcare workers with the same RoleDescription. This field can be useful in post-processing steps for grouping healthcare workers into cadres.
+- **OverheadHoursPerWeek**: Number of hours per week a clinician is expected to perform tasks including meetings, training, and supervision.
+- **StartYear**: The first year in which the RoleID is assigned healthcare tasks in each scenario.
+- **EndYear**: The last year in which the RoleID is assigned healthcare tasks in each scenario. If EndYear is left empty, the model will use the default value of the last year of the simulation.
+
+### TAB: TaskAllocByCadre
+The TaskAllocByCadre sheets use the staffing models detailed in CadreRoles sheet and define the RoleID responsible for each healthcare task. You may have one or more of these sheets for the scenarios you are modeling. The TaskAllocByCadre sheet used for each scenario is defined in the Scenarios sheet in the column sheet_Cadre. Each TaskAllocByCadre sheet is paired with the TaskValue sheet used in the same scenario. It’s very important that every indicator from the paired TaskValue sheet appears in the TaskAllocByCadre sheet because otherwise the tasks will be unassigned and thus uncounted. If you have unexpectedly low workload assigned to certain cadres of workers, this is a possible source of the error.
+
+The numbers and names of the columns can be changed, but they must be specified in the format of a two-level header comprising the first and second rows of the sheet. The first row should be in the format StartYearYYYY (e.g., StartYear2030) where YYYY represents the first year in which this allocation is made; the allocation remains in place for the remaining years unless an additional assignment is made. The second row contains RoleID selected via a drop-down menu. The first row and second row jointly reference the staffing model detailed in the CadreRoles sheet.
+For example, one could have some tasks being shifted from certain cadres of workers to other workers over time as staffing shifts, and each scenario models this shift in responsibilities slightly differently. In the TaskAllocByCadre_Comprehensive sheet, ANC visits could start out as being solely the responsibility of the Health Extension Workers (“HEW1” & “HEW2”) and then shift entirely to a cadre of new midwife staff members (“MW”) in 2025. A more complex example could be the Pneumonia (ARI) tasks, which could start as the responsibility of “HEW1” & “HEW2” and then gradually shift to the Health Officers (“HO”), Family Health Officer (“FHP1”), and Nurses (“RN”).
+
+The Total column isn’t fed into the model, but is a visual check to be sure the staff assignments sum to 100% correctly. If the Total column is above or below 100%, this will result in either under-assignment or duplicative assignment of task time. If you have an unexpected workload assigned to certain cadres of workers, this is a possible source of the error.
+
+
