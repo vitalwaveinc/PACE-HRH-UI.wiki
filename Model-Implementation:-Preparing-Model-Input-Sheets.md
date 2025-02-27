@@ -21,7 +21,7 @@ _Much of the content is also available on the IDM GitHub page for PACE-HRH. The 
 ### **TAB: Scenarios**
 The **Scenarios** sheet is the primary sheet that controls inputs to the model. Every row is a separate scenario and lists the different healthcare scenarios that you’d like to model. You may vary parameters in each scenario to compare different proposed healthcare staffing options by changing the relevant values or the tab specified to be used. For example, the default values hold the demographic and seasonality parameters consistent across scenarios but vary the healthcare tasks and staffing cadres to model proposed health system policies.
 
-- **Parameters**
+**Parameters**
 - **UniqueID**: The name of the scenario to model. The name must be unique and will be used to name the results output files after the simulation runs. This can be any useful description, but should not include special characters.
 For the UI, the UniqueID will include the region name followed by the health post type, for example afar_basic, or oromia_comprehensive.
 - **WeeksPerYr**: The number of working weeks in the year, excluding time off and absenteeism. For example, if a typical worker has 2 weeks of vacation and is absent 3 weeks per year, then this value would be 52-2-3=47.
