@@ -16,6 +16,6 @@ The generic PACE-HRH GitHub [documentation page](https://institutefordiseasemode
 
 Each tab in the model input sheet contains numerous parameters related to the tab name. The descriptions below are organized by tab, with the parameters included within each tab described below.
 
-_Much of the content is also available on the IDM GitHub page for PACE-HRH. The text below includes additional details based on Vital Wave’s experience adapting the model and modifications made in adapting the input sheet for the user interface. The original documentation [can be found at this link](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html): https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html)._
+_Much of the content is also available on the IDM GitHub page for PACE-HRH. The text below includes additional details based on Vital Wave’s experience adapting the model and modifications made in adapting the input sheet for the user interface. The original documentation [can be found at this link](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html)._
 
 
