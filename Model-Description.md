@@ -43,12 +43,16 @@ The model also includes additional data on population size, fertility, and morta
 ## PACE-HRH Model Parameters
 
 The model uses numerous parameters to generate forecasts of future workload.These parameters  represent three different dimensions that influence workload in a health system: 
-- parameters relating to local health system structure and management of workforce,
-- parameters relating to the local population size, population growth, and overall population health, 
-- parameters relating to the time period over which the simulation is run and degree of uncertainty incorporated into the simulation.
+- parameters relating to **local health system structure and management of workforce**,
+- parameters relating to the **local population size, population growth, and overall population health**, 
+- parameters relating to the **time period over which the simulation is run and degree of uncertainty** incorporated into the simulation.
 
 Key parameters in each group are summarized below, and fully detailed in the model documentation from IDM [here](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html#configure-the-model) as well as the “Preparing the Model Input Sheet" section.
 
 ### Parameters Related to Local Health System Structure and Management of Workforce
 
+The model includes numerous **parameters that relate to the management of the health workforce** that can be adjusted by the user, including the following.
 
+- Tasks performed by HWs: 
+  - Estimated time per task: this is based on the estimates from the time and motion study as a baseline. The corresponding parameters are MinsPerContact and HoursPerWeek in the model input sheet.
+  - Starting rate for tasks in the service package: the model will incorporate the starting rate for each task, which is either a prevalence or incidence percentage of the relevant population, or “all,” meaning all members of the relevant population. For tasks related to treating a disease condition, the starting rate will often mirror the prevalence or incidence in the population. For other tasks, such as vaccination, the starting rate may simply be 100% (or “all”), to indicate that all individuals in the relevant population should receive the task. This is represented as Starting Rate in the model input sheet.
