@@ -39,3 +39,16 @@ Each task can also be assigned to a specific cadre, in order to calculate the to
 Some tasks are not specific to a population ratio (e.g., training, community engagement, travel, overhead). These are included in the model on a hours per week basis. 
 
 The model also includes additional data on population size, fertility, and mortality that accounts for how the total number of people eligible for each service will change over time, as the population changes. These data are needed for estimating the workload in future years, as population changes and the change rates associated with specific tasks are applied. They are discussed in more detail in the PACE HRH Model Parameters section, below.
+
+## PACE-HRH Model Parameters
+
+The model uses numerous parameters to generate forecasts of future workload.These parameters  represent three different dimensions that influence workload in a health system: 
+- parameters relating to local health system structure and management of workforce,
+- parameters relating to the local population size, population growth, and overall population health, 
+- parameters relating to the time period over which the simulation is run and degree of uncertainty incorporated into the simulation.
+
+Key parameters in each group are summarized below, and fully detailed in the model documentation from IDM [here](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html#configure-the-model) as well as the “Preparing the Model Input Sheet" section.
+
+### Parameters Related to Local Health System Structure and Management of Workforce
+
+
