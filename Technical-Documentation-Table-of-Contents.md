@@ -11,10 +11,10 @@
 - [Understanding “Tasks” in the PACE-HRH Model and How Workload is Estimated](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#understanding-tasks-in-the-pace-hrh-model-and-how-workload-is-estimated)	
 - [PACE-HRH Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Description#pace-hrh-model-parameters)	
 
-**3. Input Data Description**
-- Input Data	
-- Data Sources	
-- Data Quality Considerations for the Ethiopia Baseline Model	
+**3. [Input Data Description](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description)**
+- [Input Data](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description#input-data)	
+- [Data Sources](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description#data-sources)	
+- [Data Quality Considerations for the Ethiopia Baseline Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Input-Data-Description#data-quality-considerations-for-the-ethiopia-pace-hrh-model---february-2025)	
 
 **4. Model Implementation: Preparing Model Input Sheets**	
 - Preparing the Model Input Sheets for the User Interface	
