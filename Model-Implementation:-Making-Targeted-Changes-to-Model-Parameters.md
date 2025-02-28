@@ -63,7 +63,7 @@ _**Where to update:**_
 3. You can make targeted changes to the time per task in the **MinsPerContact **or **HoursPerWeek** column of the sheet in the row corresponding to the task you want to update. (Note, only populate one or the other of those columns). 
 
 ### Updating information about who should receive which tasks 
-*(e.g., relevant population, starting rate, rate multiplier, number of contacts per unit, number of annual contacts, and/or change rates)* \
+*(e.g., relevant population, starting rate, rate multiplier, number of contacts per unit, number of annual contacts, and/or change rates)* 
 
 _**When you might want to update:**_ Updated guidelines or epidemiologic data practices have emerged suggesting a change to who and/or how often tasks should be delivered. This information is captured in the Task Values sheet, in the columns for relevant population, starting rate for a task, rate multiplier, number of contacts per unit, number of annual contacts, or the anticipated annual change rate for the task.
 
