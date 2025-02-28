@@ -101,4 +101,50 @@ _**Where to update:**_
 
 There are several additional changes that can be made in the model input sheet, summarized below
 
+***Table 3: Other changes that can be made in model input sheet***
+
+
+<table>
+  <tr>
+   <td>Parameter Category
+<p>
+(Tab)
+   </td>
+   <td>Potential Scenario for Updating
+   </td>
+  </tr>
+  <tr>
+   <td>Stochastic Parameters
+<p>
+(Stochastic Parameters)
+   </td>
+   <td>Users want to add more or less uncertainty to workload forecasts
+   </td>
+  </tr>
+  <tr>
+   <td>Mortality and Fertility Rates
+<p>
+(PopValues)
+   </td>
+   <td>Significantly better sub-national mortality and fertility data becomes available
+   </td>
+  </tr>
+  <tr>
+   <td>Coverage Rates
+<p>
+(CoverageRages_slowramp)
+   </td>
+   <td>Users want to explore workload requirements as coverage rates for a particular set of tasks gradually increases to a higher coverage rate over the forecast period
+   </td>
+  </tr>
+  <tr>
+   <td>Task Allocation by Cadre
+<p>
+(TaskAllocationbyCadre_xxxx)
+   </td>
+   <td>The MOH wants to explore potential effects of a task shifting plan on workload requirements for specific cadres of workers
+   </td>
+  </tr>
+</table>
+
 
