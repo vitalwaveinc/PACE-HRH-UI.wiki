@@ -44,7 +44,7 @@ The model is very sensitive to the format of the sheet. Changing, adding, or rem
 ```
 
 
-In most cases, we anticipate users will use this method to make changes to the **TaskValues** tab only. To do so, users will open the PACE-HRH-UI folder downloaded on their computer from the Zip file. Users should navigate to the “**Config” **folder, then “**region”** folder, then select the region they want to modify and open the Excel sheet within that folder, as shown in the screenshots below. 
+In most cases, we anticipate users will use this method to make changes to the **TaskValues** tab only. To do so, users will open the PACE-HRH-UI folder downloaded on their computer from the Zip file. Users should navigate to the “**Config”** folder, then “**region”** folder, then select the region they want to modify and open the Excel sheet within that folder, as shown in the screenshots below. 
 
 ***Figure 20- Model input sheets in config folder of UI***
 
