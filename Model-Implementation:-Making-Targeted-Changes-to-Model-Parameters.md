@@ -104,6 +104,7 @@ There are several additional changes that can be made in the model input sheet, 
 ***Table 3: Other changes that can be made in model input sheet***
 
 | **Parameter Category (Tab)** | **Potential Scenario for Updating** |
+| ----- | ----- |
 <table>
   <tr>
    <td>Parameter Category
