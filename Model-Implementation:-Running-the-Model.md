@@ -83,5 +83,57 @@ The utilization must be entered as a percentage, not a decimal. So the entry fie
 
 Once all the configurations are set, proceed to Step 2: Input Validation.
 
+#### Step 2: Input Validation
+
+This step will allow you to visualize and check key input parameters to the model including the population's structure, mortality, fertility, and seasonality. In most cases, the appropriate data will have been uploaded by a superuser who manages the Zip file and no changes will be needed.
+
+***Figure 5: Input validation check on PACE-HRH UI***
+
+<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image5.png "image_tooltip")
+
+When you have reviewed to satisfaction, hit the green button to proceed to Step 3.
+
+#### Step 3: Run Simulation
+
+In this step, the simulation can be run. The user can manually set the number of iterations or “runs” in the simulation, or leave the default setting of 100. When set, click the green “Run Simulation” button to start the simulation.
+
+***Figure 6 - Run simulation screen on PACE-HRH UI***
+
+<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image6.png "image_tooltip")
+
+The user interface will generate a log window as the simulation runs. This may take some time. You will see lines of script noting that results are being saved as the simulation finishes. (If you don’t see “saving results…” lines, the model is still running.)
+
+***Figure 7: Model run log updates on PACE-HRH UI***
+
+<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image7.png "image_tooltip")
+
+After the model runs, results will be shown in a series of visualizations as well as available for download as CSV files. Click on “Show/Compare Result” to see the visualization within the UI.
+
+***Figure 8 - Results dashboard on PACE-HRH UI***
+
+<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image8.png "image_tooltip")
+
+There are several different visualizations that the UI will generate automatically, noted in the green text tabs beneath the “Show/Compare Result” button. The visualization below is for the forecast by **clinical category. **
+
+***Figure 9 - Illustrative result showing time forecasts by clinical category in PACE-HRH UI***
+
+<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image9.png "image_tooltip")
+
+Users can explore different output visualizations by clicking across the tabs above the graph. Detailed interpretation guidance for each plot can be found in the [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation) section. 
+
+
+
+
+
 
 ## Troubleshooting: Understanding Validation Reports and Common Errors
