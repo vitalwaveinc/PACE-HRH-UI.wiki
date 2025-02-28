@@ -106,11 +106,11 @@ There are several additional changes that can be made in the model input sheet, 
 
 <table>
   <tr>
-   <td>**Parameter Category**
+   <td>**Parameter Category
 <p>
-**(Tab)**
+(Tab)
    </td>
-   <td>**Potential Scenario for Updating**
+   <td>Potential Scenario for Updating**
    </td>
   </tr>
   <tr>
