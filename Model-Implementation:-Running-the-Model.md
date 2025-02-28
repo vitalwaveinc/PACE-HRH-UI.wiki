@@ -47,7 +47,7 @@ Clicking on “Run new simulation” will initiate step 1 of the process for gen
 
 The UI Configuration includes 6 different fields that can be modified for each scenario. This includes:
 
-**Start Year, End Year, Region, Catchment population, Hours worked per week, **and **Target HRH Utilization, **as depicted below.
+**Start Year, End Year, Region, Catchment population, Hours worked per week,** and **Target HRH Utilization,** as depicted below.
 
 ***Figure 2: Configuration set-up screen in UI***
 
