@@ -28,10 +28,10 @@
 - Making Changes by Uploading Single Sheets through the UI	
 - Making Changes Directly to the Model Input Sheet	
 
-**7. Putting the Model to Use: Applications and Interpretation**	
-- Suggested Use: Supporting Annual Planning	
-- Illustrative Use Cases for Model Use	
-- Output Interpretation	
+**7. [Putting the Model to Use: Applications and Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#putting-the-model-to-use-applications-and-interpretation)**	
+- [Suggested Use: Supporting Annual Planning](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#suggested-use-supporting-annual-planning)	
+- [Illustrative Use Cases for Model Use](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#illustrative-use-cases-for-model-use)
+- [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation)	
 
 **8. Considerations for Use of PACE-HRH Model**
 
