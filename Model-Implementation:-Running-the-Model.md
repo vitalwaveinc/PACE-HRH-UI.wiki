@@ -248,7 +248,7 @@ This is not uncommon and just means a process got interrupted. The best course o
 
 **If a model run fails….**
 
-Review the reason listed for the failure, for example..*..substack out of range. *This typically means one of the parameters on the initial configuration page is outside the valid range. Check that utilization is between 1% and 100%, and that the end year is set to 2040.
+Review the reason listed for the failure, for example..._substack out of range_. This typically means one of the parameters on the initial configuration page is outside the valid range. Check that utilization is between 1% and 100%, and that the end year is set to 2040.
 
 If a model fails, you may have to relaunch the UI to configure a new model run. Close the window and re-run the `start_pace_ui.bat`.
 
