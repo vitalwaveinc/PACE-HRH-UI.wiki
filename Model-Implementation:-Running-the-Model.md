@@ -9,7 +9,7 @@ The steps below walk through the configuration of the UI and running of the mode
 
 ```
 Note: Use on Non-Windows Computer
-Currently, the UI only runs on Windows machines. For those using Mac or Linux computers, the model can be run in RStudio. Users must have experience using R and RStudio. See "[Getting Started with R](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-4-getting-started-with-r-studio)" in the Appendices. 
+Currently, the UI only runs on Windows machines. For those using Mac or Linux computers, the model can be run in RStudio. Users must have experience using R and RStudio. See [Getting Started with R](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-4-getting-started-with-r-studio) in the Appendices. 
 ```
 
 
