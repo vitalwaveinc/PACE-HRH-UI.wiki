@@ -121,7 +121,7 @@ After the model runs, results will be shown in a series of visualizations as wel
 
 ![alt_text](images/image8.png "image_tooltip")
 
-There are several different visualizations that the UI will generate automatically, noted in the green text tabs beneath the “Show/Compare Result” button. The visualization below is for the forecast by **clinical category. **
+There are several different visualizations that the UI will generate automatically, noted in the green text tabs beneath the “Show/Compare Result” button. The visualization below is for the forecast by **clinical category.**
 
 ***Figure 9 - Illustrative result showing time forecasts by clinical category in PACE-HRH UI***
 
