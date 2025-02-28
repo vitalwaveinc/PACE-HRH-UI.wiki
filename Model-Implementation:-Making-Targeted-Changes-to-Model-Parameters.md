@@ -14,7 +14,7 @@ Changes can be made to six model input parameters directly through the buttons o
 
 _**When you might want to update:**_ These parameters specify what workload will be forecasted - the region, the health post type, and catchment size – over what period. You will likely change these to compare workload in health posts in different regions, or between health post types in the same region, for example. These are likely to be changed often for users to compare workload across geographic populations and health post types.  
 
-_**Where to update:**_These are configured on the first screen of the UI and can be changed as desired each time the model is run.
+_**Where to update:**_ These are configured on the first screen of the UI and can be changed as desired each time the model is run.
 
 
 ## Making Changes by Uploading Single Sheets through the UI
