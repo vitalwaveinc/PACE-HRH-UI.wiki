@@ -2,6 +2,6 @@
 
 ## PACE-HRH Model
 
-## Data
+## Input Data
 
 ## User Interface
