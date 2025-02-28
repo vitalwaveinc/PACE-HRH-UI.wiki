@@ -9,7 +9,7 @@ Changes can be made to six model input parameters directly through the buttons o
 - **End Year:** default is set to 2040, which will produce estimates for every year up until 2040.
 - **Region and Health Post Type (paired):** for example, you might pick “Afar_Comprehensive” from the dropdown menu, which will model an average Comprehensive Health Post workload in Afar
 - **Catchment population size:** This is the catchment population for the health post. Larger catchment populations will necessarily require more hours of health worker time because there will be more people who need services.
-- **Hours worked per week: ** This can be adjusted to reflect the anticipated standard workweek in the future.
+- **Hours worked per week:** This can be adjusted to reflect the anticipated standard workweek in the future.
 - **Target HRH Utilization:** The default is set at 85% and can be adjusted downward to reflect a higher proportion of unproductive time. It can also be adjusted upwards, but best practice is that 85% is the upper limit of productivity and more than that is likely not realistic.
 
 _**When you might want to update:**_ These parameters specify what workload will be forecasted - the region, the health post type, and catchment size – over what period. You will likely change these to compare workload in health posts in different regions, or between health post types in the same region, for example. These are likely to be changed often for users to compare workload across geographic populations and health post types.  
