@@ -153,3 +153,115 @@ Below, the UI compares forecasts between Basic and Comprehensive HPs in Afar by 
 ***Figure 11 - Comparing two different model run results***
 
 ## Troubleshooting: Understanding Validation Reports and Common Errors
+
+The UI includes a feature that will produce a basic validation report in Step Two of the User Interface. The purpose of this report is to enable the user to more easily see anomalies in the configured data that might cause errors or lead to unrealistic forecast results. 
+
+***Figure 12 - Input validation report***
+
+<p id="gdcalert12" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image11.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert13">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image11.png "image_tooltip")
+
+The **Validation Report** will flag any irregularities in the model input data before actually running the model. It will flag both issues that are out of the expected range and that users may wish to review, but will not cause the model to fail. For example, it may flag that the gender balance in certain age bands may be imbalanced (this can happen for many reasons and is not necessarily a cause for concern, but can be a prompt for users to check the data). If there is an error that will cause model failure, it will generally also be identified at this stage. At the point of packaging the model input sheets into the Zip file, they will be clear of any such failures, but if additional sheets are introduced in the future, the validation report can help identify potential errors. 
+
+The Validation Report includes four sections:
+
+1. Input validation check: checks for input values outside expected ranges.
+2. Model requirements check: checks for duplicates.
+3. Custom data check: checks for irregularities in custom data uploaded by users, in this case, the seasonality data associated with some tasks in the model.
+4. Seasonality Curves: checks that seasonality data sum to 1 for each condition, representing the full disease burden (100%) over the course of the year.
+
+### Input Validation Check
+
+* Input data check: this checks that all of the necessary data is provided for population, seasonality curves, stochastic values, task values and total population. It provides a color-coded response to flag four levels of review: 
+    * information only (blue)
+    * failure (red)
+    * warning (yellow)
+    * passes (teal)
+
+The graph shows how many rows on the sheet have each result. 
+
+***Figure 13 - Summary input validation in the validation report***
+
+**Illustrative Input Validation Check Results**
+
+<p id="gdcalert13" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image12.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert14">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image12.png "image_tooltip")
+
+For example, in the results above, the blue color indicates “information only” and indicates that 15 of the change rates associated with population values might need review as they vary from a typical range. 
+
+If users scroll down on the validation report, it will highlight the 15 values with the “information only” result and tell the user what the normal range is. 
+
+***Figure 14 - Illustrative Explanation of Input Validation Results: Change Rate “information only” result***
+
+<p id="gdcalert14" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image13.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert15">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image13.png "image_tooltip")
+
+In this case, the model defines “normal” as +/- 2% of the initial value, meaning change rates are normally between 0.98 and 1.02. In our data set, based on fertility and mortality data from the DHS, the change rates are slightly out of this “normal” range. Given that they are based on Ethiopia-specific data, in this case we are leaving the change rates as the data indicate. 
+
+Similarly, the yellow bar at the bottom highlights that 76 rows of the 101 age-band rows in the Total Pop sheet are outside the expected gender balance ratio. If users scroll down, the validation report includes a table with the specific results generating the warning
+
+***Figure 15 - Illustrative Explanation of Input Validation Results: Gender Imbalance Warning***
+
+<p id="gdcalert15" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image14.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert16">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image14.png "image_tooltip")
+ In this case, lower female population is expected in Ethiopia because of high maternal mortality. 
+
+### Model Requirement Check
+
+This portion of the validation report validates that there are no duplicate tasks listed in the model. If there are, this will cause a model failure. This check will inform you where the duplicate task is if one exists. In this case, the requirement check passes.
+
+***Figure 16 - Model requirement check summary in the validation report***
+
+<p id="gdcalert16" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image15.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert17">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image15.png "image_tooltip")
+
+### Custom Data Check
+
+This portion reviews possible errors in custom data added, for example, seasonality. It will highlight values that vary from global averages. In this case, the seasonality data come from peer-reviewed papers in reputable journals, so in this case we will ignore the possible error flagged.
+
+***Figure 17 - Model requirement check summary in the validation report***
+
+<p id="gdcalert17" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image16.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert18">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image16.png "image_tooltip")
+
+### Seasonality Curve
+
+The validation report also checks the seasonality curves. The seasonality curves represent the proportion of the task observed in each month of the year, so that the sum of the 12 values for each task with seasonality should be 1.0. In this case, all curves sum to 1 and pass the check. If changes need to be made, they should be made on the **<code>SeasonalityCurves</code> **Tab of the model input sheet.
+
+***Figure 18- Seasonality check summary in the validation report***
+
+<p id="gdcalert18" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image17.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert19">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image17.png "image_tooltip")
+
+### Other Common Troubleshooting
+
+**If the UI stalls or turns gray….**
+
+This is not uncommon and just means a process got interrupted. The best course of action is to relaunch the UI by closing out your current window, going back to the folder where you downloaded all the files in the Zip file, and re-running the **<code>start_pace_ui.bat </code>**file.
+
+**If a model run fails….**
+
+Review the reason listed for the failure, for example..*..substack out of range. *This typically means one of the parameters on the initial configuration page is outside the valid range. Check that utilization is between 1% and 100%, and that the end year is set to 2040.
+
+If a model fails, you may have to relaunch the UI to configure a new model run. Close the window and re-run the `start_pace_ui.bat`.
+
+**If you aren’t seeing results…**
+
+Be sure to click the gray “Show/Compare Result” button to load the visualizations from the most recently completed model run.
+
+### Managing Model Outputs
+
+Each run of the model will generate a number of comma separated value (CSV) output files. These can be found in the PACE-HRH-UI folder, in the **pace_results** folder. A subfolder for each run will be created, using the name you chose for the run. The CSV files are used to generate the plots, and can also be imported and used for ad hoc analysis in R or Stata. Along with the output CSV files, the input data that was used for the model run is also included in an Excel file named config.xlsx. If you are sharing data to higher levels of the health system, you should include the config.xlsx file that generated the results - it will have the same name that is entered when you run the model in the UI. 
+
+***Figure 19 - Model outputs saved in pace-results folder***
+
+<p id="gdcalert19" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image18.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert20">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image18.png "image_tooltip")
