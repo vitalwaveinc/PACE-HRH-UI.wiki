@@ -33,3 +33,11 @@ The UI allows users to upload new population values without having to leave the 
 
 
 ## Making Changes Directly to the Model Input Sheet
+
+Users can change model input parameters directly in the model input sheet that the UI pulls data from. This sheet contains all the tabs discussed in [Preparing the Model Input Sheets for the User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets#preparing-the-model-input-sheets-for-the-user-interface). 
+
+```
+User Tip
+
+The model is very sensitive to the format of the sheet. Changing, adding, or removing columns, column names, or any other changes are likely to cause errors. Be very careful while making edits that you do not change names, add or delete spaces, change the case of column labels, or change anything other than the desired values.
+```
