@@ -82,7 +82,7 @@ _**When you might want to update:**_ New tasks have been identified by users or 
 _**Where to update:**_
 - Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
 - Navigate to the tab that starts with “**Task Values**.”
-- To add a task, you must add a row with a unique task name, and fill out all of the corresponding columns in that row. Note, this means **you will need to identify a new unique indicator name for the task, **define the **relevant population** for the task, its **designation as a clinical or nonclinical task**, as well as **the appropriate service or clinical category**, the **starting rate **in the population, any anticipated **annual change rate**, the **number of contacts per unit**, and **the time per task**. 
+- To add a task, you must add a row with a unique task name, and fill out all of the corresponding columns in that row. Note, this means **you will need to identify a new unique indicator name for the task**, define the **relevant population** for the task, its **designation as a clinical or nonclinical task**, as well as **the appropriate service or clinical category**, the **starting rate** in the population, any anticipated **annual change rate**, the **number of contacts per unit**, and **the time per task**. 
 - The new task must also be added to the **CadreRoles** tab as well.
 - Save the model input sheet in the “region” folder file of the config folder for the UI.
 
@@ -93,7 +93,7 @@ _**When you might want to update:**_ HPs in the region of interest do not offer 
 _**Where to update:**_
 - Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
 - Navigate to the tab that starts with “**Task Values**.”
-- To remove a task, it is best **not **to delete the entire row in case you ever want to add the task back. Instead, simply remove the value from the **MinsPerContact **or **HoursPerWeek **column of the task row. The cell will fill with a #NA to indicate there is no time value specified for the task. This will effectively remove it from the model simulation.  
+- To remove a task, it is best **not** to delete the entire row in case you ever want to add the task back. Instead, simply remove the value from the **MinsPerContact** or **HoursPerWeek** column of the task row. The cell will fill with a #NA to indicate there is no time value specified for the task. This will effectively remove it from the model simulation.  
 - Hit “save” in the same location (the “region” folder  file of the config folder for the UI) and close the sheet.
 
 
