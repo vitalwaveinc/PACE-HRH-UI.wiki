@@ -23,8 +23,7 @@ The PACE-HRH model forecasts are generated from the data in the model input shee
     * running the model, and
     * comparing estimated workload with the outputs of separate model runs in which different target schedules were set. 
 
-  To use the model this way, users must specify target coverage ramp-up rates in the  \
-“CoverageRates” tab, save the model input sheet, then create a copy of the model of the sheet with the comparison scenario and give it a unique name. Users can create as many copies as they like, each with distinct ramp-up scenarios, as long as each model input sheet is saved with a unique title. Users can then open the UI, run each scenario by selecting the input sheet with the given file name, and compare outputs. 
+  To use the model this way, users must specify target coverage ramp-up rates in the “CoverageRates” tab, save the model input sheet, then create a copy of the model of the sheet with the comparison scenario and give it a unique name. Users can create as many copies as they like, each with distinct ramp-up scenarios, as long as each model input sheet is saved with a unique title. Users can then open the UI, run each scenario by selecting the input sheet with the given file name, and compare outputs. 
 
 - **Estimating impact of utilization on FTE requirements.** The model’s “utilization” parameter allows users to specify the percentage of the health workers’ time that they are busy with tasks. This is usually no more than 85%, as workers necessarily take breaks and have moments of down-time throughout the day. In scenarios where workers may be waiting for clients to arrive at the health post for significant parts of the day, utilization may be much lower. Users can run the model multiple times to see the impact of different utilization rates on Cadre FTEs. 
 
