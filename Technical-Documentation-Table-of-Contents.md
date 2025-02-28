@@ -29,7 +29,6 @@
 - [Making Changes Directly to the Model Input Sheet](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-directly-to-the-model-input-sheet)	
 
 **7. [Putting the Model to Use: Applications and Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#putting-the-model-to-use-applications-and-interpretation)**	
-- [Suggested Use: Supporting Annual Planning](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#suggested-use-supporting-annual-planning)	
 - [Illustrative Use Cases for Model Use](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#illustrative-use-cases-for-model-use)
 - [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation)	
 
