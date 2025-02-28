@@ -36,8 +36,89 @@ The UI allows users to upload new population values without having to leave the 
 
 Users can change model input parameters directly in the model input sheet that the UI pulls data from. This sheet contains all the tabs discussed in [Preparing the Model Input Sheets for the User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets#preparing-the-model-input-sheets-for-the-user-interface). 
 
+
 ```
 User Tip
 
 The model is very sensitive to the format of the sheet. Changing, adding, or removing columns, column names, or any other changes are likely to cause errors. Be very careful while making edits that you do not change names, add or delete spaces, change the case of column labels, or change anything other than the desired values.
 ```
+
+In most cases, we anticipate users will use this method to make changes to the **TaskValues** tab only. To do so, users will open the PACE-HRH-UI folder downloaded on their computer from the Zip file. Users should navigate to the “**Config” **folder, then “**region”** folder, then select the region they want to modify and open the Excel sheet within that folder, as shown in the screenshots below. 
+
+***Figure 20- Model input sheets in config folder of UI***
+
+
+
+<p id="gdcalert21" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image19.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert22">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+
+![alt_text](images/image19.png "image_tooltip")
+
+
+
+### Updating time per task values
+
+***When you might want to update: ***Updated or more specific time and motion data is available for one or more tasks. You can update times for specific tasks without having to change the time for every task.
+
+***Where to update: ***
+
+
+
+1. Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
+2. Navigate to the tab that starts with “**Task Values**.”
+3. You can make targeted changes to the time per task in the **MinsPerContact **or **HoursPerWeek** column of the sheet in the row corresponding to the task you want to update. (Note, only populate one or the other of those columns). 
+
+
+### Updating information about who should receive which tasks 
+
+*(e.g., relevant population, starting rate, rate multiplier, number of contacts per unit, number of annual contacts, and/or change rates)* \
+
+
+*When you might want to update: *Updated guidelines or epidemiologic data practices have emerged suggesting a change to who and/or how often tasks should be delivered. This information is captured in the Task Values sheet, in the columns for relevant population, starting rate for a task, rate multiplier, number of contacts per unit, number of annual contacts, or the anticipated annual change rate for the task.
+
+For example, new clinical guidelines might expand the relevant population for a screening task - in which case you might want to edit the relevant population. Alternatively, new data may suggest a greater or smaller than expected change in prevalence of a specific condition, which might cause you to want to update the change rate associated with tasks that treat that condition. 
+
+*Where to update: *
+
+
+
+* Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
+* Navigate to the tab that starts with “**Task Values**.”
+* You can make targeted changes in any of the columns associated with the task, including the **Relevant Population, StartingRateInPop, Rate Multiplier, NumContactsPerUnit, NumContactsAnnual, or AnnualDeltaRatio** columns.
+* Hit “save” in the same location (the “region” folder  file of the config folder for the UI) when you are done and close the sheet. 
+
+
+### Adding new tasks to the model input sheet
+
+***When you might want to update: ***New tasks have been identified by users or added to the HEP plan.
+
+***Where to update: ***
+
+
+
+* Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
+* Navigate to the tab that starts with “**Task Values**.”
+* To add a task, you must add a row with a unique task name, and fill out all of the corresponding columns in that row. Note, this means **you will need to identify a new unique indicator name for the task, **define the **relevant population** for the task, its **designation as a clinical or nonclinical task**, as well as **the appropriate service or clinical category**, the **starting rate **in the population, any anticipated **annual change rate**, the **number of contacts per unit**, and **the time per task**. 
+* The new task must also be added to the **CadreRoles** tab as well.
+* Save the model input sheet in the “region” folder file of the config folder for the UI.
+
+
+### Removing tasks from the model
+
+***When you might want to update: ***HPs in the region of interest do not offer some of the tasks that other regions do.
+
+***Where to update: ***
+
+
+
+* Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
+* Navigate to the tab that starts with “**Task Values**.”
+* To remove a task, it is best **not **to delete the entire row in case you ever want to add the task back. Instead, simply remove the value from the **MinsPerContact **or **HoursPerWeek **column of the task row. The cell will fill with a #NA to indicate there is no time value specified for the task. This will effectively remove it from the model simulation.  
+* Hit “save” in the same location (the “region” folder  file of the config folder for the UI) and close the sheet.
+
+
+### Other changes users can make in the underlying model input sheet 
+
+There are several additional changes that can be made in the model input sheet, summarized below
+
+
