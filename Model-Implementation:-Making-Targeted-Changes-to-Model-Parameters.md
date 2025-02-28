@@ -60,7 +60,7 @@ _**Where to update:**_
 
 1. Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
 2. Navigate to the tab that starts with “**Task Values**.”
-3. You can make targeted changes to the time per task in the **MinsPerContact **or **HoursPerWeek** column of the sheet in the row corresponding to the task you want to update. (Note, only populate one or the other of those columns). 
+3. You can make targeted changes to the time per task in the **MinsPerContact** or **HoursPerWeek** column of the sheet in the row corresponding to the task you want to update. (Note, only populate one or the other of those columns). 
 
 ### Updating information about who should receive which tasks 
 *(e.g., relevant population, starting rate, rate multiplier, number of contacts per unit, number of annual contacts, and/or change rates)* 
