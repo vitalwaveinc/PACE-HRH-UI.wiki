@@ -4,8 +4,8 @@ Through the course of this project, the project team has identified additional c
 
 ## PACE-HRH Model
 
-* **Improve accounting for tasks that do not have an intuitive starting rate or relevant population. 
-  **Build in a way to indicate change rate associated with tasks measured in hours per week that won’t necessarily be proportional to population (i.e., not having to define a relevant population and starting rate).
+* **Improve accounting for tasks that do not have an intuitive starting rate or relevant population.** 
+  *Build in a way to indicate change rate associated with tasks measured in hours per week that won’t necessarily be proportional to population (i.e., not having to define a relevant population and starting rate).
 * **Consider methods that would enable the model to incorporate health shocks**.
     * Choose a small set of anticipatable shocks in Ethiopia, for example, famine or malaria, and develop a “package” of tasks and associate workload that could be integrated into the model as an add-on to workload from the routine task list.  
 * **Consider various “optimize” functions.**
