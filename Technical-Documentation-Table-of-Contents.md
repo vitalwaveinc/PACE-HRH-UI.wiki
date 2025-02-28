@@ -23,10 +23,10 @@
 - [Getting Started with Shiny User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model#getting-started-with-shiny-user-interface)	
 - [Troubleshooting: Understanding Validation Reports and Common Errors](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model#troubleshooting-understanding-validation-reports-and-common-errors)	
 
-**6. Model Implementation: Making Targeted Changes to Model Parameters**	
-- Making Changes Directly through the UI	
-- Making Changes by Uploading Single Sheets through the UI	
-- Making Changes Directly to the Model Input Sheet	
+**6. [Model Implementation: Making Targeted Changes to Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters)**	
+- [Making Changes Directly through the UI](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-directly-through-the-ui)	
+- [Making Changes by Uploading Single Sheets through the UI](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-by-uploading-single-sheets-through-the-ui)	
+- [Making Changes Directly to the Model Input Sheet](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-directly-to-the-model-input-sheet)	
 
 **7. [Putting the Model to Use: Applications and Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#putting-the-model-to-use-applications-and-interpretation)**	
 - [Suggested Use: Supporting Annual Planning](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#suggested-use-supporting-annual-planning)	
