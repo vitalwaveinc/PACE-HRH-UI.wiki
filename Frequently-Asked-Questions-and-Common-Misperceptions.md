@@ -18,7 +18,7 @@ The time per task data reflects the median time taken to deliver the task, acros
 
 However, the model does allow users to specify the proportion of a task that is delivered by specific cadres of workers, such that workload for different cadres may be estimated. For example, if 80% of vaccinations are done by health extension workers and 20% by nurses, the time required for provision of vaccinations would be allocated across cadres accordingly.
 
-**How does the model handle the issue of service coverage? **
+**How does the model handle the issue of service coverage?**
 The model includes a parameter that allows users to set the percentage of the population that is covered by the task. The default is that coverage is assumed to be 100%, meaning that the forecasted workload reflects the time it would take to achieve 100% coverage of the relevant population for each task. If users want to see workload in scenarios where coverage begins at less than 100% and works up to 100% coverage over time, those changes can be made in the model input sheet.
 
 **How does the model enable comparison between different scenarios?**
