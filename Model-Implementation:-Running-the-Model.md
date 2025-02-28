@@ -232,7 +232,7 @@ This portion reviews possible errors in custom data added, for example, seasonal
 
 ### Seasonality Curve
 
-The validation report also checks the seasonality curves. The seasonality curves represent the proportion of the task observed in each month of the year, so that the sum of the 12 values for each task with seasonality should be 1.0. In this case, all curves sum to 1 and pass the check. If changes need to be made, they should be made on the **<code>SeasonalityCurves</code> **Tab of the model input sheet.
+The validation report also checks the seasonality curves. The seasonality curves represent the proportion of the task observed in each month of the year, so that the sum of the 12 values for each task with seasonality should be 1.0. In this case, all curves sum to 1 and pass the check. If changes need to be made, they should be made on the **<code>SeasonalityCurves</code>** Tab of the model input sheet.
 
 ***Figure 18- Seasonality check summary in the validation report***
 
@@ -244,7 +244,7 @@ The validation report also checks the seasonality curves. The seasonality curves
 
 **If the UI stalls or turns gray….**
 
-This is not uncommon and just means a process got interrupted. The best course of action is to relaunch the UI by closing out your current window, going back to the folder where you downloaded all the files in the Zip file, and re-running the **<code>start_pace_ui.bat </code>**file.
+This is not uncommon and just means a process got interrupted. The best course of action is to relaunch the UI by closing out your current window, going back to the folder where you downloaded all the files in the Zip file, and re-running the **<code>start_pace_ui.bat </code>** file.
 
 **If a model run fails….**
 
