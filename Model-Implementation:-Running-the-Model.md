@@ -131,9 +131,25 @@ There are several different visualizations that the UI will generate automatical
 
 Users can explore different output visualizations by clicking across the tabs above the graph. Detailed interpretation guidance for each plot can be found in the [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation) section. 
 
+***Figure 10 - Options for visualizing results***
 
+<p id="gdcalert11" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert12">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
+![alt_text](images/image10.png "image_tooltip")
 
+To compare different scenarios, simply complete model runs for the scenarios or choice, saving the results each time. The UI will automatically save runs and they will show up in a list at the top of the screen after completing each model run. 
 
+To view the results of two separate runs side-by-side, click the “select” box on the far right of each run you would like to compare, and click “Show/Compare Result” again. This may take some time. The UI will refresh with adjacent plots of the selected simulations. 
+
+If users wish to compare the results of different model runs, simply check the boxes next to the runs to be compared and hit the “Show/Compare Result” button again. 
+
+```
+User Tip
+Users can only compare results that have the same start and end date for the forecast. If you select runs that have different start and end dates, the UI will only compare the years that overlap in both runs.
+```
+
+Below, the UI compares forecasts between Basic and Comprehensive HPs in Afar by Service Category. 
+
+***Figure 11 - Comparing two different model run results***
 
 ## Troubleshooting: Understanding Validation Reports and Common Errors
