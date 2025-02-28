@@ -32,7 +32,7 @@
 - [Illustrative Use Cases for Model Use](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#illustrative-use-cases-for-model-use)
 - [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation)	
 
-**8. Considerations for Use of PACE-HRH Model**
+**8. [Considerations for Use of PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Considerations-for-Use-of-PACE%E2%80%90HRH-Model)**
 
 **9. Future Improvements**	
 - PACE-HRH Model	
