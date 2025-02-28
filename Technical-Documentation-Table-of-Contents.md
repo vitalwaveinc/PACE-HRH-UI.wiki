@@ -34,10 +34,10 @@
 
 **8. [Considerations for Use of PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Considerations-for-Use-of-PACE%E2%80%90HRH-Model)**
 
-**9. Future Improvements**	
-- PACE-HRH Model	
-- Data	
-- User Interface	
+**[9. Future Improvements](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements)**	
+- [PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#pace-hrh-model)	
+- [Input Data](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#input-data)	
+- [User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#user-interface)	
 
 **10. Contribution and Support**	
 
