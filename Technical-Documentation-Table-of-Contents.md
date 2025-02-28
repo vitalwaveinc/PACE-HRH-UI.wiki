@@ -34,16 +34,16 @@
 
 **8. [Considerations for Use of PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Considerations-for-Use-of-PACE%E2%80%90HRH-Model)**
 
-**[9. Future Improvements](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements)**	
+**9. [Future Improvements](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements)**	
 - [PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#pace-hrh-model)	
 - [Input Data](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#input-data)	
 - [User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Future-Improvements#user-interface)	
 
-**10. Contribution and Support**	
+**10. [Contribution and Support](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Contribution-and-Support)**	
 
-**11. References**	
+**11. [References](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/References)**	
 
-**12. Frequently Asked Questions and Common Misperceptions**	
+**12. [Frequently Asked Questions and Common Misperceptions](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Frequently-Asked-Questions-and-Common-Misperceptions)**	
 
 **[Appendices](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices)**	
 - [Appendix 1: List of Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-1-list-of-model-parameters)	
