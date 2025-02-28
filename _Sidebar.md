@@ -8,7 +8,7 @@
 5. [Model Implementation: Running the Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Running-the-Model)
 6. [Model Implementation: Making Targeted Changes to Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters)
 7. [Putting the Model to Use: Applications and Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#putting-the-model-to-use-applications-and-interpretation)
-8. Considerations for Use of PACE-HRH Model
+8. [Considerations for Use of PACE-HRH Model](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Considerations-for-Use-of-PACE%E2%80%90HRH-Model)
 9. Future Improvements
 10. Contribution and Support
 11. References
