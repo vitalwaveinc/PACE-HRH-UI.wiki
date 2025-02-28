@@ -41,6 +41,47 @@ The first screen on the UI allows a user to choose a new run, rerun based on pre
 
 ![alt_text](images/image1.png "image_tooltip")
 
+Clicking on “Run new simulation” will initiate step 1 of the process for generating a model run. 
+
+#### Step 1: Configuration
+
+The UI Configuration includes 6 different fields that can be modified for each scenario. This includes:
+
+**Start Year, End Year, Region, Catchment population, Hours worked per week, **and **Target HRH Utilization, **as depicted below.
+
+***Figure 2: Configuration set-up screen in UI***
+
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image2.png "image_tooltip")
+
+To run a simulation for a specific region and health post type, select that region and health post type from the dropdown. It will ask you to confirm that you wish to use regional data. Click “Proceed.”
+
+***Figure 3: Region Select field warning on PACE-HRH UI***
+
+<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image3.png "image_tooltip")
+
+Once you click “proceed,” the UI configuration screen will update with the default values of the selected sheet. Initially, the default values are from 2020 to 2040, the default region is Tigray_Merged, the catchment size is 2000, the target hours per week are set to 40 hrs/wk and 85% utilization. 
+
+If you change the health post type, the UI will update the default catchment population accordingly. (This may take a few moments, but you will see the values in the Catchment Population field update - the default for Comprehensive is 7,000, for Basic is 4,000, and Merged is 15,000.)
+
+If you wish to make changes from the default values, use the interface to set the desired start and end year for the simulation, along with the appropriate catchment size for the population. If desired, the hours worked per week and target utilization can also be changed. 
+
+```
+User Tip
+
+The utilization must be entered as a percentage, not a decimal. So the entry field for 85% utilization should be 85, not 0.85.
+```
+
+***Figure 4: Configuration settings on PACE-HRH UI after proceeding with a change in region***
+
+<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+![alt_text](images/image4.png "image_tooltip")
+
+Once all the configurations are set, proceed to Step 2: Input Validation.
 
 
 ## Troubleshooting: Understanding Validation Reports and Common Errors
