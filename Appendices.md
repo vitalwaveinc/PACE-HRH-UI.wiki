@@ -1136,7 +1136,7 @@ Additional parameters in this sheet that are not in the UI version of the model 
 
 The __RegionalData__ sheet is the source file for all of the regional data included in other sheets that is pulled in via VLOOKUP in Excel. For example, the __StartingRateInPop__ used in the __TaskValues__ sheet comes from the source values in this sheet. If you want to retain the multi-geography structure currently used in the model, we recommend changing the values here. However, the model pulls from the sheets listed above, so you can also change the values directly in those sheets.
 
-### Getting Started in R Studio \
+### Getting Started in R Studio 
 
 
 The generic PACE-HRH model developed and maintained by IDM is available on GitHub: [https://github.com/InstituteforDiseaseModeling/PACE-HRH](https://github.com/InstituteforDiseaseModeling/PACE-HRH), including directions for installation, complete documentation of the model, and contributing guidelines. 
