@@ -1092,3 +1092,47 @@ disinfection, etc.)
 ## Appendix 4: Getting Started with R Studio
 
 ### Preparing the Model Input Sheet for Use in R
+
+The PACE-HRH model was originally designed to run in R Studio from an Excel-based model input sheet. The User Interface described in the documentation above intends to simplify the model configuration and enable use by a wider range of potential users, including those who do not have access to or are not familiar with R Studio. However, if users wish to run the model directly from a model input sheet using R rather than the User Interface, they can. There are several differences in the model input sheet that is used to prepare model runs in this method, noted below. Otherwise, users may consult IDM’s existing instructions for running the model in R, which are linked below.
+
+
+### Preparing the Model Input Sheet for Use in R
+
+The model input sheet for use with R contains several additional tabs beyond what are in the model input sheet for the UI. Specifically, the R-support sheet functions as a “master” sheet for all regions as it has an additional tab, __RegionSelect,__ that dynamically updates the other tabs based on the region selected. This allows users to create a sheet for each region using a dropdown in this tab; whereas the sheets that are used in the UI are already configured for a specific region and health post model. 
+
+It also includes a large number of formulas that pull data from source tabs of the sheet into other sheets. In the process of trying to simplify the model input sheet for the UI, many of these tabs are removed and the values are represented as values rather than formulas. This makes it simpler to modify any single sheet, which is how most users are anticipated to interact with the sheets. In the event users wish to explore using R and full model input sheets, the additional tabs including additional __PopValues __tabs, the __TaskValues_ref __tab, and __Regional Data__ tabs are reproduced from[ IDM’s documentation](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html) below. 
+
+
+#### __TAB: RegionSelect__
+
+The __RegionSelect__ sheet specifies the geographic region to be simulated.
+
+__Parameters__
+
+
+
+1. __adminNameAsUsed__: The human-readable name for each administrative unit. You may include units at different levels, for example an entire country and also the administrative districts within that country. Provide the values in column F, which will populate the drop-down menu in column B. The selection you make in column B will populate the relevant population, fertility, mortality, and incidence rates are updated throughout the workbook.
+2. __adminCode__: The unique numerical code for the administrative district. Provide the values in column G. Selecting from the drop-down menu in column B will populate the __adminCode__ in column C.
+
+The model input sheet also has additional source data tabs that are referenced via formulas in other areas of the sheet. This allows specific elements to be updated once and applied to all regions; however, it also makes it easier for users to inadvertently alter or delete formulas that will cause the model to break. Edits to the model input sheet should be made with care. Description of the Regional Data tab is included in IDM’s full documentation and reproduced below: 
+
+
+#### __TAP: PopValues__
+
+If you look at the equation in each cell, you can see that the data is being sourced from another sheet in the workbook. This is not the case in the UI sheet, but is true of the full sheet that is supported by R. The __PopValues__ sheet is the one used as an input to the model, so values can be changed directly here if you prefer.
+
+
+#### __TAB: Task Values__
+
+Additional parameters in this sheet that are not in the UI version of the model input sheet include:
+
+
+
+* __Geography__: Automatically filled based on the region specified in the __RegionSelect__ sheet. Do not change this column manually.
+* __TaskValue_ref: __The model input sheet that runs in R provides a reference sheet (__TaskValues_ref__) that is a complete list of healthcare tasks, such as vaccination, education about contraceptives, antenatal care, etc. You can down-select the tasks included in your model by deleting rows on the reference sheet and all other __TaskValues__ sheets. This is very similar to the TaskValues sheet in the UI. The difference is that in R, the model input sheet uses TaskValues_ref as the source sheet for all tasks, which get pulled into the TaskValues_ sheet for each health post type. Thus, you can update on TaskValues_ref and it will automatically populate the appropriate TaskValues sheet through a VLOOKUP. These sheets are not in the model input sheet for the UI in order to simplify the sheet for regional-level users.
+
+
+#### __TAB: RegionalData__
+
+The __RegionalData__ sheet is the source file for all of the regional data included in other sheets that is pulled in via VLOOKUP in Excel. For example, the __StartingRateInPop__ used in the __TaskValues__ sheet comes from the source values in this sheet. If you want to retain the multi-geography structure currently used in the model, we recommend changing the values here. However, the model pulls from the sheets listed above, so you can also change the values directly in those sheets.
+
