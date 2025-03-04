@@ -107,9 +107,9 @@ There are several additional changes that can be made in the model input sheet, 
   <tr>
    <td><strong>Parameter Category</strong>
 <p>
-(Tab)
+<strong>(Tab)</strong>
    </td>
-   <td>Potential Scenario for Updating
+   <td><strong>Potential Scenario for Updating</strong>
    </td>
   </tr>
   <tr>
