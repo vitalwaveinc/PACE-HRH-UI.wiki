@@ -1136,3 +1136,27 @@ Additional parameters in this sheet that are not in the UI version of the model 
 
 The __RegionalData__ sheet is the source file for all of the regional data included in other sheets that is pulled in via VLOOKUP in Excel. For example, the __StartingRateInPop__ used in the __TaskValues__ sheet comes from the source values in this sheet. If you want to retain the multi-geography structure currently used in the model, we recommend changing the values here. However, the model pulls from the sheets listed above, so you can also change the values directly in those sheets.
 
+### Getting Started in R Studio \
+
+
+The generic PACE-HRH model developed and maintained by IDM is available on GitHub: [https://github.com/InstituteforDiseaseModeling/PACE-HRH](https://github.com/InstituteforDiseaseModeling/PACE-HRH), including directions for installation, complete documentation of the model, and contributing guidelines. 
+
+Vital Wave forked the repository to make additional changes based on additional data and feedback generated through this project. The forked repository is available at: [https://github.com/vitalwaveinc/PACE-HRH-UI](https://github.com/vitalwaveinc/PACE-HRH-UI)
+
+Updated directions to install the model are available at: [https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html). 
+
+1. Clone the repository.
+2. In RStudio, open the "Run simulations.R" script.
+3. From the Tools menu, select Install Packages ....
+4. Under Install from:, select the most recent version of the PACE-HRH package binary zip file.
+5. Select the installation location and then click Install.
+6. You may see a banner at the top of the screen that indicates some dependent packages that are required. Select Yes to enable installation.
+
+__Documentation__
+
+Complete documentation, including R code reference and getting started guidance, is available at: [https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html](https://institutefordiseasemodeling.github.io/PACE-HRH/articles/pacehrh.html)
+
+__Package Dependencies__
+
+PACE-HRH depends on the following user-installed R packages: jsonlite, readxl, data.table, assertthat, dplyr, magrittr, ggplot2, scales, methods, truncnorm, tibble, testthat, roxytest, readr, tidyr, installr, withr, knitr, rmarkdown, validate, kableExtra, stringr, pandoc. The script util\setup.R can be used to install these packages.
+
