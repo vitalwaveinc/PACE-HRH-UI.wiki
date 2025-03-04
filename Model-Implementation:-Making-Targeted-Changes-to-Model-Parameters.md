@@ -105,7 +105,7 @@ There are several additional changes that can be made in the model input sheet, 
 
 <table>
   <tr>
-   <td>Parameter Category
+   <td><strong>Parameter Category</strong>
 <p>
 (Tab)
    </td>
