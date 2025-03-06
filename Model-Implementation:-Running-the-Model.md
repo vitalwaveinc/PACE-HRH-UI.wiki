@@ -49,17 +49,13 @@ The UI Configuration includes 6 different fields that can be modified for each s
 
 ***Figure 2: Configuration set-up screen in UI***
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image2.png "image_tooltip")
+![Set Up](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture2.png)
 
 To run a simulation for a specific region and health post type, select that region and health post type from the dropdown. It will ask you to confirm that you wish to use regional data. Click “Proceed.”
 
 ***Figure 3: Region Select field warning on PACE-HRH UI***
 
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image3.png "image_tooltip")
+![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture3.png)
 
 Once you click “proceed,” the UI configuration screen will update with the default values of the selected sheet. Initially, the default values are from 2020 to 2040, the default region is Tigray_Merged, the catchment size is 2000, the target hours per week are set to 40 hrs/wk and 85% utilization. 
 
@@ -75,9 +71,7 @@ The utilization must be entered as a percentage, not a decimal. So the entry fie
 
 ***Figure 4: Configuration settings on PACE-HRH UI after proceeding with a change in region***
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image4.png "image_tooltip")
+![Settings](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture4.png)
 
 Once all the configurations are set, proceed to Step 2: Input Validation.
 
