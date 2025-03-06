@@ -37,7 +37,7 @@ The first screen on the UI allows a user to choose a new run, rerun based on pre
 
 ***Figure 1 - Introductory screen for PACE-HRH UI***
 
-![](https://github.com/vitalwaveinc/PACE-HRH-UI/tree/main/img)
+![Intro](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure1.png)
 
 ![Introduction](/img/1.Figure1.png)
 
