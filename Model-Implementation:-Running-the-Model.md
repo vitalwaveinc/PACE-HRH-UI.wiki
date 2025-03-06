@@ -37,9 +37,7 @@ The first screen on the UI allows a user to choose a new run, rerun based on pre
 
 ***Figure 1 - Introductory screen for PACE-HRH UI***
 
-https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure1.png
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here ([to images/image1.png](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure1.png)). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 ![alt_text](images/image1.png "image_tooltip")
 
