@@ -42,9 +42,7 @@ This view answers the question: **How is HW time distributed across different ca
 
 ***Figure 21 - Interpretation of Stacked Bar Forecast by Clinical Category***
 
-<p id="gdcalert22" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image20.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert23">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image20.png "image_tooltip")
+![Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture21.png)
 
 ### Interpreting Forecasts by Service Category - Stacked Bar Charts
 
@@ -58,9 +56,7 @@ This view is equivalent to looking at the sum of the clinical- acute, clinical- 
 
 ***Figure 22 - Interpretation of stacked bar forecast by service category***
 
-<p id="gdcalert23" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image21.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert24">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image21.png "image_tooltip")
+![Stacked](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture22.png)
 
 ### Interpreting Individual Category Plots 
 
@@ -70,9 +66,7 @@ This view helps answer the question: **Which category of tasks is taking the mos
 
 ***Figure 23: Interpretation of individual category plots (by service category or clinical category)***  
 
-<p id="gdcalert24" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image22.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert25">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image22.png "image_tooltip")
+![Plots](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture23.png)
 
 ### Interpreting Cadre Roles Plot 
 
@@ -80,9 +74,7 @@ The Cadre Roles plots takes the total workload (in hrs/wk) and distributes it ac
  
 ***Figure 24: Interpretation of Cadre Roles plot***
 
-<p id="gdcalert25" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image23.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert26">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image23.png "image_tooltip")
+![FTE](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture24.png)
 
 ### Interpreting “By Cadre FTE”  Plot
 
@@ -90,9 +82,8 @@ The “By Cadre FTE” plot takes the workload forecast and the Task Allocation 
 
 ***Figure 25: Interpretation of by Cadre FTE plot***
 
-<p id="gdcalert26" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image24.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert27">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+![FTE](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture25.png)
 
-![alt_text](images/image24.png "image_tooltip")
 
 ### Combining Model Outputs with Additional Data to Inform More Diverse Planning Questions
 
