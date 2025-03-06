@@ -48,9 +48,7 @@ In most cases, we anticipate users will use this method to make changes to the *
 
 ***Figure 20- Model input sheets in config folder of UI***
 
-<p id="gdcalert21" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image19.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert22">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image19.png "image_tooltip")
+![Config](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture20.png)
 
 ### Updating time per task values
 
