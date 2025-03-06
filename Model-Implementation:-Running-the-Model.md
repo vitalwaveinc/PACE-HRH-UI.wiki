@@ -71,7 +71,7 @@ The utilization must be entered as a percentage, not a decimal. So the entry fie
 
 ***Figure 4: Configuration settings on PACE-HRH UI after proceeding with a change in region***
 
-![Settings](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture4.png)
+![Settings](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure4.png)
 
 Once all the configurations are set, proceed to Step 2: Input Validation.
 
