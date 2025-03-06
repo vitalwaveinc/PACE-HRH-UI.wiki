@@ -37,7 +37,7 @@ The first screen on the UI allows a user to choose a new run, rerun based on pre
 
 ***Figure 1 - Introductory screen for PACE-HRH UI***
 
-![Intro](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture1.png)
+![Intro](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure1.png)
 
 Clicking on “Run new simulation” will initiate step 1 of the process for generating a model run. 
 
