@@ -81,7 +81,7 @@ This step will allow you to visualize and check key input parameters to the mode
 
 ***Figure 5: Input validation check on PACE-HRH UI***
 
-![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture5.png)
+![Validation](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture5.png)
 
 When you have reviewed to satisfaction, hit the green button to proceed to Step 3.
 
@@ -91,37 +91,31 @@ In this step, the simulation can be run. The user can manually set the number of
 
 ***Figure 6 - Run simulation screen on PACE-HRH UI***
 
-![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture6.png)
+![Simulation](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture6.png)
 
 The user interface will generate a log window as the simulation runs. This may take some time. You will see lines of script noting that results are being saved as the simulation finishes. (If you don’t see “saving results…” lines, the model is still running.)
 
 ***Figure 7: Model run log updates on PACE-HRH UI***
 
-![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture7.png)
+![Run](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture7.png)
 
 After the model runs, results will be shown in a series of visualizations as well as available for download as CSV files. Click on “Show/Compare Result” to see the visualization within the UI.
 
 ***Figure 8 - Results dashboard on PACE-HRH UI***
 
-<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image8.png "image_tooltip")
+![Results](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture8.png)
 
 There are several different visualizations that the UI will generate automatically, noted in the green text tabs beneath the “Show/Compare Result” button. The visualization below is for the forecast by **clinical category.**
 
 ***Figure 9 - Illustrative result showing time forecasts by clinical category in PACE-HRH UI***
 
-<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image9.png "image_tooltip")
+![Time](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure9.png)
 
 Users can explore different output visualizations by clicking across the tabs above the graph. Detailed interpretation guidance for each plot can be found in the [Output Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#output-interpretation) section. 
 
 ***Figure 10 - Options for visualizing results***
 
-<p id="gdcalert11" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert12">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image10.png "image_tooltip")
+![Options](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure10.png)
 
 To compare different scenarios, simply complete model runs for the scenarios or choice, saving the results each time. The UI will automatically save runs and they will show up in a list at the top of the screen after completing each model run. 
 
@@ -138,15 +132,15 @@ Below, the UI compares forecasts between Basic and Comprehensive HPs in Afar by 
 
 ***Figure 11 - Comparing two different model run results***
 
+![Compare](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure11.png)
+
 ## Troubleshooting: Understanding Validation Reports and Common Errors
 
 The UI includes a feature that will produce a basic validation report in Step Two of the User Interface. The purpose of this report is to enable the user to more easily see anomalies in the configured data that might cause errors or lead to unrealistic forecast results. 
 
 ***Figure 12 - Input validation report***
 
-<p id="gdcalert12" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image11.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert13">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image11.png "image_tooltip")
+![Report](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure12.png)
 
 The **Validation Report** will flag any irregularities in the model input data before actually running the model. It will flag both issues that are out of the expected range and that users may wish to review, but will not cause the model to fail. For example, it may flag that the gender balance in certain age bands may be imbalanced (this can happen for many reasons and is not necessarily a cause for concern, but can be a prompt for users to check the data). If there is an error that will cause model failure, it will generally also be identified at this stage. At the point of packaging the model input sheets into the Zip file, they will be clear of any such failures, but if additional sheets are introduced in the future, the validation report can help identify potential errors. 
 
@@ -171,9 +165,7 @@ The graph shows how many rows on the sheet have each result.
 
 **Illustrative Input Validation Check Results**
 
-<p id="gdcalert13" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image12.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert14">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image12.png "image_tooltip")
+![Summary](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure13.png)
 
 For example, in the results above, the blue color indicates “information only” and indicates that 15 of the change rates associated with population values might need review as they vary from a typical range. 
 
@@ -181,9 +173,7 @@ If users scroll down on the validation report, it will highlight the 15 values w
 
 ***Figure 14 - Illustrative Explanation of Input Validation Results: Change Rate “information only” result***
 
-<p id="gdcalert14" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image13.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert15">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image13.png "image_tooltip")
+![Explanation](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure14.png)
 
 In this case, the model defines “normal” as +/- 2% of the initial value, meaning change rates are normally between 0.98 and 1.02. In our data set, based on fertility and mortality data from the DHS, the change rates are slightly out of this “normal” range. Given that they are based on Ethiopia-specific data, in this case we are leaving the change rates as the data indicate. 
 
@@ -191,9 +181,8 @@ Similarly, the yellow bar at the bottom highlights that 76 rows of the 101 age-b
 
 ***Figure 15 - Illustrative Explanation of Input Validation Results: Gender Imbalance Warning***
 
-<p id="gdcalert15" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image14.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert16">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+![Gender](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure15.png)
 
-![alt_text](images/image14.png "image_tooltip")
  In this case, lower female population is expected in Ethiopia because of high maternal mortality. 
 
 ### Model Requirement Check
@@ -202,9 +191,7 @@ This portion of the validation report validates that there are no duplicate task
 
 ***Figure 16 - Model requirement check summary in the validation report***
 
-<p id="gdcalert16" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image15.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert17">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image15.png "image_tooltip")
+![Requirement](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure16.png)
 
 ### Custom Data Check
 
@@ -212,9 +199,7 @@ This portion reviews possible errors in custom data added, for example, seasonal
 
 ***Figure 17 - Model requirement check summary in the validation report***
 
-<p id="gdcalert17" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image16.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert18">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image16.png "image_tooltip")
+![Check](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure17.png)
 
 ### Seasonality Curve
 
@@ -222,9 +207,7 @@ The validation report also checks the seasonality curves. The seasonality curves
 
 ***Figure 18- Seasonality check summary in the validation report***
 
-<p id="gdcalert18" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image17.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert19">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image17.png "image_tooltip")
+![Seasonality](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure18.png)
 
 ### Other Common Troubleshooting
 
@@ -248,6 +231,5 @@ Each run of the model will generate a number of comma separated value (CSV) outp
 
 ***Figure 19 - Model outputs saved in pace-results folder***
 
-<p id="gdcalert19" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image18.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert20">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+![Outputs](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure19.png)
 
-![alt_text](images/image18.png "image_tooltip")
