@@ -81,9 +81,7 @@ This step will allow you to visualize and check key input parameters to the mode
 
 ***Figure 5: Input validation check on PACE-HRH UI***
 
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image5.png "image_tooltip")
+![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture5.png)
 
 When you have reviewed to satisfaction, hit the green button to proceed to Step 3.
 
@@ -93,17 +91,13 @@ In this step, the simulation can be run. The user can manually set the number of
 
 ***Figure 6 - Run simulation screen on PACE-HRH UI***
 
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image6.png "image_tooltip")
+![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture6.png)
 
 The user interface will generate a log window as the simulation runs. This may take some time. You will see lines of script noting that results are being saved as the simulation finishes. (If you don’t see “saving results…” lines, the model is still running.)
 
 ***Figure 7: Model run log updates on PACE-HRH UI***
 
-<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image7.png "image_tooltip")
+![Region](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture7.png)
 
 After the model runs, results will be shown in a series of visualizations as well as available for download as CSV files. Click on “Show/Compare Result” to see the visualization within the UI.
 
