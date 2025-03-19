@@ -1160,3 +1160,4 @@ __Package Dependencies__
 
 PACE-HRH depends on the following user-installed R packages: jsonlite, readxl, data.table, assertthat, dplyr, magrittr, ggplot2, scales, methods, truncnorm, tibble, testthat, roxytest, readr, tidyr, installr, withr, knitr, rmarkdown, validate, kableExtra, stringr, pandoc. The script util\setup.R can be used to install these packages.
 
+## Zip File Installation
