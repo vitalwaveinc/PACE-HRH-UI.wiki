@@ -48,3 +48,4 @@
 - [Appendix 2: Data Dictionary](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-2-data-dictionary)	
 - [Appendix 3:  List of Tasks included in Model Input Sheet](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-3-list-of-tasks-included-in-model-input-sheet)	
 - [Appendix 4: Getting Started with R Studio](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-4-getting-started-with-r-studio)
+- [Appendix 5: Zip File Installation]
