@@ -2,7 +2,7 @@
 
 **How important is population data to the model?**
 
-The model is highly sensitive to population data, fertility rate, and mortality rates. The “population-aware” element of the model highlights that anticipating the needs associated with population growth is a key capability of the model. As such, changes to these values can significantly affect the outcome given that time required to deliver tasks is tightly linked to the number of people who require each task to be completed. Users should be comfortable with the source of this data as it is the strongest driver of overall time requirements. See the [data validation sheet](https://docs.google.com/spreadsheets/d/1UuVLPSqvxrJ57TJjrd3vwoeEiuNNavqU0hO_2HxqtP0/edit?usp=sharing) for a description of the source data included in this version of the model. 
+The model is highly sensitive to population data, fertility rate, and mortality rates. The “population-aware” element of the model highlights that anticipating the needs associated with population growth is a key capability of the model. As such, changes to these values can significantly affect the outcome given that time required to deliver tasks is tightly linked to the number of people who require each task to be completed. Users should be comfortable with the source of this data as it is the strongest driver of overall time requirements. See the [data dictionary](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/EXTERNAL%20Ethiopia%20HEP%20HRH%20Modeling%20Project_%20Summary%20Level%20Data%20Dictionary.xlsx) for a description of the source data included in this version of the model. 
 
 **Where does data about time per task come from? How does it account for the fact that some health workers will do tasks faster than others?**
 
