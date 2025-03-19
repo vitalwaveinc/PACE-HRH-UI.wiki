@@ -21,7 +21,7 @@ The model and input sheets are packaged as a Zip file for Windows machines. The 
 3. Choose a location on your machine to store the files.
 4. Once the extraction is complete, double click the *start_pace_ui.bat* file. This will launch a command window, and a browser window with the UI. 
 
-If you need further guidance downloading and extracting the Zip file please [see this guidance](https://docs.google.com/document/d/1yvHEMq0-rkxhrvgNTegi4y2w3aSkZyLKGn7F7onsK4Q/edit?usp=drive_link).
+If you need further guidance downloading and extracting the Zip file please [see this guidance](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Appendices#appendix-5-zip-file-installation).
 
 ### Creating Updated Zip Files 
 
