@@ -1162,8 +1162,48 @@ PACE-HRH depends on the following user-installed R packages: jsonlite, readxl, d
 
 ## Appendix 5: Zip File Installation
 
-***1. Download the Zip file from the shared folder***
+**1. Download the Zip file from the shared folder**
 
-![Download](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip%201.png)
+![Folder](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip%201.png)
+
+**2. Once file is downloaded (approximately 311 MB), open the file**
+
+![Open](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip%202.png)
+
+**3. It may take a moment to load all the files. You should be able to see multiple folders at the top and the start_pace_ui.bat file as the second to last file. Once all files are loaded, click Extract All at the top right.**
+
+![Load](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip3.png)
+
+**4. Once you hit “Extract All,” you will be prompted to select a destination to save all the file. The default is often a folder within the Downloads folder. You can use the default location or select somewhere else on your computer.**
+
+![Save](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip4.png)
+
+**5. Extract the files. This may take a while - on my machine it took 10-15 minutes.** 
+
+![Extract](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip5.png)
+
+**6. Once all the files are extracted, navigate to the folder selected in Step 4 above.**
+
+![Navigate](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip6.png)
+
+**7. From here, select the “start_pace_ui.bat” file. You don’t need to download it at this point, just open the file. Doing so will launch a command prompt window and very quickly after that launch the UI in your default browser.**
+
+![Start](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip7.png)
+
+**8. At this point, you may get another pop-up stating that it is an unrecognized application. If you don’t see this, skip to 9 below.**
+
+![pop up](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip8.png)
+
+If you see this pop up, select “More info” and then click “run anyway.”
+
+![more info](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip8B.png)
+
+**9. This will cause the command prompt window to open. You should see the file path where you extracted all the files and a line that notes “No installation needed.”**
+
+![command](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/zip9.png)
+
+**10. At the same time or shortly after, the UI will launch in your default browser. From here, you can skip to “Navigating the User Interface”.**
+
+![command](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/zip10.png)
 
 
