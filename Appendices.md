@@ -1162,7 +1162,7 @@ PACE-HRH depends on the following user-installed R packages: jsonlite, readxl, d
 
 ## Appendix 5: Zip File Installation
 
-***1. Download the Zip file from the shared folder**(
+***1. Download the Zip file from the shared folder***
 
 ![Download](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Zip%201.png)
 
