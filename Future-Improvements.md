@@ -20,8 +20,9 @@ Through the course of this project, the project team has identified additional c
 
 ## User Interface
 
-* Develop a long-term productization plan for the UI with intended users. This will require additional coordination with MOH on deployment approaches. 
+* Develop a long-term productization plan for the UI with intended users. This version of the UI has a limited number of features and may need additional development to better meet needs of priority use cases.
 * Once the deployment model is decided upon, update and maintain a product roadmap. 
+**Potential additional features:**
 * Decide on packaging as either web app or standalone solution.
 * Allow upload of a new sheet for cadre allocation (or paired cadre roles and task allocation by cadre).
 * Incorporate an additional coveragerate_slowramp tab for advanced users to allow comparison of two different trajectories for reaching 100% coverage. 
