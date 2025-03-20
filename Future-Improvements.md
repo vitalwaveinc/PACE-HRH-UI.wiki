@@ -22,6 +22,7 @@ Through the course of this project, the project team has identified additional c
 
 * Develop a long-term productization plan for the UI with intended users. This version of the UI has a limited number of features and may need additional development to better meet needs of priority use cases.
 * Once the deployment model is decided upon, update and maintain a product roadmap. 
+
 **Potential additional features:**
 * Decide on packaging as either web app or standalone solution.
 * Allow upload of a new sheet for cadre allocation (or paired cadre roles and task allocation by cadre).
