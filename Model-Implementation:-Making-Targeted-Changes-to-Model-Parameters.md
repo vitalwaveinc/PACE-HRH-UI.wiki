@@ -34,6 +34,17 @@ In most cases, we anticipate users will use this method to make changes to the *
 
 ![Config](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture20.png)
 
+### Updating population values
+
+_**When you might want to update:**_ More recent population data has become available for your region.
+
+_**Where to update:**_
+
+1. Navigate to the Config folder, then Region folder, then select the region you wish to change and open the Excel spreadsheet within. 
+2. Navigate to the tab that starts with “Total Pop.”
+3. You can make changes to the population in the four columns labeled age, male, female, and total. 
+4. Note, the population data must be in one-year age bands and disaggregated by sex. You may need to use a separate statistical program to interpolate one-year age bands from your population data if it is compiled, for example, in five or ten year age bands. For this version of the model, one-year age bands were determined through [spline interpolation](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/splinefun).
+
 ### Updating time per task values
 
 _**When you might want to update:**_ Updated or more specific time and motion data is available for one or more tasks. You can update times for specific tasks without having to change the time for every task.
