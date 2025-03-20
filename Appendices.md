@@ -174,7 +174,7 @@
 
 ## Appendix 2: Data Dictionary
 
-Available at this link: [EXTERNAL Ethiopia HEP HRH Modeling Project: Summary Level Data Dictionary (working version)](https://docs.google.com/spreadsheets/d/1CBfp0cK4VGFJDeyl5_B_081K9l4KbDy3qJ3_ZN0p9ns/edit?usp=sharing)
+Available for download at this link: [EXTERNAL Ethiopia HEP HRH Modeling Project: Summary Level Data Dictionary](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/EXTERNAL%20Ethiopia%20HEP%20HRH%20Modeling%20Project_%20Summary%20Level%20Data%20Dictionary.xlsx). 
 
 ## Appendix 3: List of Tasks included in Model Input Sheet
 
