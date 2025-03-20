@@ -25,7 +25,6 @@
 
 **6. [Model Implementation: Making Targeted Changes to Model Parameters](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters)**	
 - [Making Changes Directly through the UI](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-directly-through-the-ui)	
-- [Making Changes by Uploading Single Sheets through the UI](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-by-uploading-single-sheets-through-the-ui)	
 - [Making Changes Directly to the Model Input Sheet](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Making-Targeted-Changes-to-Model-Parameters#making-changes-directly-to-the-model-input-sheet)	
 
 **7. [Putting the Model to Use: Applications and Interpretation](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Putting-the-Model-to-Use:-Applications-and-Interpretation#putting-the-model-to-use-applications-and-interpretation)**	
