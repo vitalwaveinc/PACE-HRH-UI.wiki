@@ -16,22 +16,6 @@ _**When you might want to update:**_ These parameters specify what workload will
 
 _**Where to update:**_ These are configured on the first screen of the UI and can be changed as desired each time the model is run.
 
-
-## Making Changes by Uploading Single Sheets through the UI
-The UI allows users to upload new population values without having to leave the UI interface. 
-
-### Updating population values
-
-***When you might want to update:*** More recent population data has become available for your region.
-
-***Where to update:***
-1. Navigate to the Configuration Setup page of the UI. 
-2. On the bottom of the page, click on the button labeled “Other Inputs (Optional)". 
-3. Click on “population data.”
-4. Upload a new sheet that is configured like the **Total Population** tab - four columns labeled age, male, female, and total. A template of this sheet that can be used for modification is available [here](https://drive.google.com/drive/folders/1_EALFmPg_X2v-8BzEIB0FzLkP3cxWArD?usp=drive_link).
-5. Note, the population data **must be in one-year age bands** and disaggregated by sex. You may need to use a separate statistical program to interpolate one-year age bands from your population data if it is compiled, for example, in five or ten year age bands. For this version of the model, one-year age bands were determined through [spline interpolation](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/splinefun). 
-
-
 ## Making Changes Directly to the Model Input Sheet
 
 Users can change model input parameters directly in the model input sheet that the UI pulls data from. This sheet contains all the tabs discussed in [Preparing the Model Input Sheets for the User Interface](https://github.com/vitalwaveinc/PACE-HRH-UI/wiki/Model-Implementation:-Preparing-Model-Input-Sheets#preparing-the-model-input-sheets-for-the-user-interface). 
