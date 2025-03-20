@@ -58,15 +58,15 @@ This view is equivalent to looking at the sum of the clinical- acute, clinical- 
 
 ![Stacked](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture22.png)
 
-### Interpreting Individual Category Plots 
+### Interpreting Individual Category Plots - Individual Clinical Category or Individual Service Category 
 
-This style of plot can be applied to either forecasts by Clinical Category or Service Category. By plotting each task category individually, the forecasted change in time required for planned service is more clearly seen and it is easier to identify which categories are increasing or decreasing more than others. 
+This style of plot can be applied to either forecasts by Clinical Category or Service Category. By plotting each task category individually, the forecasted change in time required for the tasks in each categoryplanned service is more clearly seen and it is easier to identify which categories are increasing or decreasing more than others. 
 
 This view helps answer the question: **Which category of tasks is taking the most (or the least) amount of HW time?**
 
 ***Figure 23: Interpretation of individual category plots (by service category or clinical category)***  
 
-![Plots](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Picture23.png)
+![Plots](https://github.com/vitalwaveinc/PACE-HRH-UI/blob/main/img/Figure%2023%20New.png)
 
 ### Interpreting Cadre Roles Plot 
 
