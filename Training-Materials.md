@@ -7,3 +7,4 @@
 5. [Setting and Adjusting Coverage Rates](https://youtu.be/NzRUarqNmN4)
 6. [Setting Coverage Targets in the Model Input Sheet](https://youtu.be/QQOZwoSuBU0)
 7. [Comparing Workload of Different Coverage Targets](https://youtu.be/oQwzcWyLuKk)
+8. [Creating a Stand-alone Zip File of the PACE-HRH UI](https://youtu.be/BinS7Z8ljKA)
